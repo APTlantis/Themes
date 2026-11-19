@@ -1,0 +1,152 @@
+.apt-site {
+  color-scheme: dark;
+  --apt-background: #011535;
+  --apt-foreground: #FDFEFE;
+  --apt-panel: #102036;
+  --apt-elevated: #1A2A41;
+  --apt-muted: #3899F1;
+  --apt-primary: #659FFF;
+  --apt-secondary: #8595B5;
+  --apt-selection: #00286A;
+  --apt-selection-text: #FDFEFE;
+  --apt-border: #268AE1;
+  --apt-warning: #F9D896;
+  --apt-error: #BC9966;
+  --apt-success: #37F0FC;
+  --apt-info: #89D1FC;
+  --apt-keyword: #89A8C8;
+  --apt-string: #8595B5;
+  --apt-number: #F9D896;
+  --apt-function: #5F9AE5;
+  --apt-type: #E16BFB;
+  --apt-operator: #37F0FC;
+  --apt-constant: #BC9966;
+  --apt-comment: #3899F1;
+  --apt-nav-bg: #09121F;
+  --apt-nav-text: #FDFEFE;
+  --apt-nav-muted: #268AE1;
+  --apt-nav-border: #268AE1;
+  --apt-hero-bg: #111B29;
+  --apt-hero-text: #FDFEFE;
+  --apt-hero-muted: #268AE1;
+  --apt-hero-border: #268AE1;
+  --apt-card-bg: #16202E;
+  --apt-card-text: #FDFEFE;
+  --apt-card-muted: #2C8FE6;
+  --apt-card-border: #268AE1;
+  --apt-input-bg: #050D1A;
+  --apt-input-text: #FDFEFE;
+  --apt-input-muted: #268AE1;
+  --apt-input-border: #268AE1;
+  --apt-dialog-bg: #1F2938;
+  --apt-dialog-text: #FDFEFE;
+  --apt-dialog-muted: #3A9BF3;
+  --apt-dialog-border: #268AE1;
+  --apt-table-bg: #0D1624;
+  --apt-table-text: #FDFEFE;
+  --apt-table-muted: #268AE1;
+  --apt-table-border: #268AE1;
+  --apt-footer-bg: #030916;
+  --apt-footer-text: #FDFEFE;
+  --apt-footer-muted: #268AE1;
+  --apt-footer-border: #268AE1;
+  --apt-primary-rest-bg: #00215B;
+  --apt-primary-rest-text: #FDFEFE;
+  --apt-primary-rest-border: #1F75FF;
+  --apt-primary-hover-bg: #002C74;
+  --apt-primary-hover-text: #FDFEFE;
+  --apt-primary-hover-border: #1F75FF;
+  --apt-primary-pressed-bg: #001743;
+  --apt-primary-pressed-text: #FDFEFE;
+  --apt-primary-pressed-border: #1F75FF;
+  --apt-primary-disabled-bg: #00123A;
+  --apt-primary-disabled-text: #FDFEFE;
+  --apt-primary-disabled-border: #1F75FF;
+  --apt-secondary-rest-bg: #1C263B;
+  --apt-secondary-rest-text: #FDFEFE;
+  --apt-secondary-rest-border: #6E7E9D;
+  --apt-secondary-hover-bg: #283348;
+  --apt-secondary-hover-text: #FDFEFE;
+  --apt-secondary-hover-border: #6E7E9D;
+  --apt-secondary-pressed-bg: #111A2E;
+  --apt-secondary-pressed-text: #FDFEFE;
+  --apt-secondary-pressed-border: #6E7E9D;
+  --apt-secondary-disabled-bg: #0C1529;
+  --apt-secondary-disabled-text: #FDFEFE;
+  --apt-secondary-disabled-border: #6E7E9D;
+  --apt-success-bg: #001A1D;
+  --apt-success-text: #37F0FC;
+  --apt-success-border: #37F0FC;
+  --apt-warning-bg: #1E1402;
+  --apt-warning-text: #F9D896;
+  --apt-warning-border: #F9D896;
+  --apt-error-bg: #1E1405;
+  --apt-error-text: #BC9966;
+  --apt-error-border: #BC9966;
+  --apt-info-bg: #031825;
+  --apt-info-text: #89D1FC;
+  --apt-info-border: #89D1FC;
+  --apt-link-hover: #659FFF;
+  --apt-link-visited: #90A1C1;
+  --apt-focus: #1F75FF;
+}
+
+.apt-site{background:var(--apt-background);color:var(--apt-foreground);font:16px/1.65 system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
+.apt-site *{box-sizing:border-box}.apt-site .apt-wrap{max-width:1160px;margin:auto;padding:clamp(18px,4vw,48px)}
+.apt-site h1,.apt-site h2,.apt-site h3{line-height:1.15;letter-spacing:-.025em}.apt-site h1{font-size:clamp(2.3rem,6vw,4.6rem);max-width:15ch;margin:.3em 0}
+.apt-site .apt-eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--apt-secondary)}
+.apt-site a{color:var(--apt-primary);text-underline-offset:4px}.apt-site a:visited{color:var(--apt-link-visited)}.apt-site a:hover{color:var(--apt-link-hover)}
+.apt-site :focus-visible{outline:3px solid var(--apt-focus);outline-offset:4px}
+.apt-site ::selection{background:var(--apt-selection);color:var(--apt-selection-text)}
+.apt-site .apt-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.apt-site .apt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
+.apt-site .apt-muted{color:var(--apt-muted)}.apt-site .apt-metric{font-size:2.4rem;font-weight:650;display:block}
+.apt-site .apt-panel{background:var(--apt-panel);padding:24px}.apt-site .apt-elevated{background:var(--apt-elevated);padding:24px}
+.apt-site .apt-button{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:650;padding:11px 20px;border:1px solid;border-radius:8px;cursor:pointer;text-decoration:none}
+.apt-site .apt-button:disabled{cursor:not-allowed}.apt-site input,.apt-site textarea,.apt-site select{font:inherit;border:1px solid var(--apt-input-border);border-radius:6px;padding:10px 12px;width:100%;background:var(--apt-input-bg);color:var(--apt-input-text)}
+.apt-site input::placeholder,.apt-site textarea::placeholder{color:var(--apt-input-muted)}.apt-site label{display:block;margin:16px 0 6px}.apt-site input[type=checkbox]{width:auto;accent-color:var(--apt-primary)}
+.apt-site .apt-scroll{overflow:auto}.apt-site table{border-collapse:collapse;width:100%;min-width:500px}.apt-site td,.apt-site th{text-align:left;border-bottom:1px solid var(--apt-table-border);padding:12px}
+.apt-site details{border:1px solid var(--apt-border);border-radius:8px;padding:16px;margin:14px 0}.apt-site summary{cursor:pointer;font-weight:650}
+.apt-site pre{background:var(--apt-panel);color:var(--apt-foreground);padding:20px;overflow:auto}.apt-site code{font-family:ui-monospace,monospace}
+.apt-site dialog{max-width:min(580px,90vw);border-radius:12px;padding:28px}.apt-site dialog::backdrop{background:var(--apt-background);opacity:.8}
+.apt-site .apt-message{padding:16px 20px;border-left:4px solid;margin:14px 0;border-radius:4px}
+.apt-site .apt-card{padding:24px;border:1px solid;border-radius:12px}.apt-site .apt-nav{border-bottom:1px solid;padding:20px clamp(18px,4vw,48px)}
+.apt-site .apt-footer{padding:32px clamp(18px,4vw,48px);border-top:1px solid}.apt-site .apt-hero{border-bottom:1px solid}
+.apt-site .apt-nav{background:var(--apt-nav-bg);color:var(--apt-nav-text);border-color:var(--apt-nav-border)}
+.apt-site .apt-nav .apt-muted{color:var(--apt-nav-muted)}
+.apt-site .apt-hero{background:var(--apt-hero-bg);color:var(--apt-hero-text);border-color:var(--apt-hero-border)}
+.apt-site .apt-hero .apt-muted{color:var(--apt-hero-muted)}
+.apt-site .apt-card{background:var(--apt-card-bg);color:var(--apt-card-text);border-color:var(--apt-card-border)}
+.apt-site .apt-card .apt-muted{color:var(--apt-card-muted)}
+.apt-site .apt-input{background:var(--apt-input-bg);color:var(--apt-input-text);border-color:var(--apt-input-border)}
+.apt-site .apt-input .apt-muted{color:var(--apt-input-muted)}
+.apt-site .apt-dialog{background:var(--apt-dialog-bg);color:var(--apt-dialog-text);border-color:var(--apt-dialog-border)}
+.apt-site .apt-dialog .apt-muted{color:var(--apt-dialog-muted)}
+.apt-site .apt-table{background:var(--apt-table-bg);color:var(--apt-table-text);border-color:var(--apt-table-border)}
+.apt-site .apt-table .apt-muted{color:var(--apt-table-muted)}
+.apt-site .apt-footer{background:var(--apt-footer-bg);color:var(--apt-footer-text);border-color:var(--apt-footer-border)}
+.apt-site .apt-footer .apt-muted{color:var(--apt-footer-muted)}
+.apt-site .apt-button.apt-primary,.apt-site .apt-button.apt-primary[data-state="rest"]{background:var(--apt-primary-rest-bg);color:var(--apt-primary-rest-text);border-color:var(--apt-primary-rest-border)}
+.apt-site .apt-button.apt-primary:hover:not(:disabled),.apt-site .apt-button.apt-primary[data-state="hover"]{background:var(--apt-primary-hover-bg);color:var(--apt-primary-hover-text);border-color:var(--apt-primary-hover-border)}
+.apt-site .apt-button.apt-primary:active:not(:disabled),.apt-site .apt-button.apt-primary[data-state="pressed"]{background:var(--apt-primary-pressed-bg);color:var(--apt-primary-pressed-text);border-color:var(--apt-primary-pressed-border)}
+.apt-site .apt-button.apt-primary:disabled,.apt-site .apt-button.apt-primary[data-state="disabled"]{background:var(--apt-primary-disabled-bg);color:var(--apt-primary-disabled-text);border-color:var(--apt-primary-disabled-border)}
+.apt-site .apt-button.apt-secondary,.apt-site .apt-button.apt-secondary[data-state="rest"]{background:var(--apt-secondary-rest-bg);color:var(--apt-secondary-rest-text);border-color:var(--apt-secondary-rest-border)}
+.apt-site .apt-button.apt-secondary:hover:not(:disabled),.apt-site .apt-button.apt-secondary[data-state="hover"]{background:var(--apt-secondary-hover-bg);color:var(--apt-secondary-hover-text);border-color:var(--apt-secondary-hover-border)}
+.apt-site .apt-button.apt-secondary:active:not(:disabled),.apt-site .apt-button.apt-secondary[data-state="pressed"]{background:var(--apt-secondary-pressed-bg);color:var(--apt-secondary-pressed-text);border-color:var(--apt-secondary-pressed-border)}
+.apt-site .apt-button.apt-secondary:disabled,.apt-site .apt-button.apt-secondary[data-state="disabled"]{background:var(--apt-secondary-disabled-bg);color:var(--apt-secondary-disabled-text);border-color:var(--apt-secondary-disabled-border)}
+.apt-site .apt-message.apt-success{background:var(--apt-success-bg);color:var(--apt-success-text);border-color:var(--apt-success-border)}
+.apt-site .apt-text-success{color:var(--apt-success)}
+.apt-site .apt-message.apt-warning{background:var(--apt-warning-bg);color:var(--apt-warning-text);border-color:var(--apt-warning-border)}
+.apt-site .apt-text-warning{color:var(--apt-warning)}
+.apt-site .apt-message.apt-error{background:var(--apt-error-bg);color:var(--apt-error-text);border-color:var(--apt-error-border)}
+.apt-site .apt-text-error{color:var(--apt-error)}
+.apt-site .apt-message.apt-info{background:var(--apt-info-bg);color:var(--apt-info-text);border-color:var(--apt-info-border)}
+.apt-site .apt-text-info{color:var(--apt-info)}
+.apt-site .apt-code-keyword{color:var(--apt-keyword)}
+.apt-site .apt-code-string{color:var(--apt-string)}
+.apt-site .apt-code-number{color:var(--apt-number)}
+.apt-site .apt-code-function{color:var(--apt-function)}
+.apt-site .apt-code-type{color:var(--apt-type)}
+.apt-site .apt-code-operator{color:var(--apt-operator)}
+.apt-site .apt-code-constant{color:var(--apt-constant)}
+.apt-site .apt-code-comment{color:var(--apt-comment)}

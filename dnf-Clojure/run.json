@@ -1,0 +1,89 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Clojure",
+  "variant": "dark",
+  "source_sha256": "5b16273c0b5bb8db7834c6c4a79d978d74c5f1978f8a129dcdfc9b84eb3a8686",
+  "theme_identity": {
+    "version": 2,
+    "prefix": "dnf",
+    "slug": "clojure",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 2
+      },
+      {
+        "source": "source.filename",
+        "version": 2
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/dnf-clojure-windows-terminal-files.json",
+    "siyuan": "siyuan/dnf-clojure-siyuan-files.json",
+    "typora": "typora/dnf-clojure-typora-files.json",
+    "powerpoint": "powerpoint/dnf-clojure-powerpoint-files.json",
+    "alacritty": "alacritty/dnf-clojure-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/dnf-clojure-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/dnf-clojure-sublime-text-files.json",
+    "svg": "svg/dnf-clojure-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/dnf-clojure-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/dnf-clojure-data-visualization-files.json",
+    "website": "website/dnf-clojure-website-files.json",
+    "kmindz": "kmindz/dnf-clojure-kmindz-files.json",
+    "markdown": "markdown/dnf-clojure-markdown-files.json",
+    "codemirror5": "codemirror5/dnf-clojure-codemirror5-files.json",
+    "codemirror6": "codemirror6/dnf-clojure-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 82.43971903843664,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 82.43971903843664,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_23",
+      "hue_distance": 62.19744328874299,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_29",
+      "roles": [
+        "warning",
+        "error"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

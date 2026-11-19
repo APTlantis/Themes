@@ -1,0 +1,85 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Vue",
+  "variant": "dark",
+  "source_sha256": "3d585faa1bbbba56fe7360571f0b3f1fdf4606ed368d749972148a1d6907f1c2",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "vue",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-vue-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-vue-siyuan-files.json",
+    "typora": "typora/apt-vue-typora-files.json",
+    "powerpoint": "powerpoint/apt-vue-powerpoint-files.json",
+    "alacritty": "alacritty/apt-vue-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-vue-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-vue-sublime-text-files.json",
+    "svg": "svg/apt-vue-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-vue-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-vue-data-visualization-files.json",
+    "website": "website/apt-vue-website-files.json",
+    "kmindz": "kmindz/apt-vue-kmindz-files.json",
+    "markdown": "markdown/apt-vue-markdown-files.json",
+    "codemirror5": "codemirror5/apt-vue-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-vue-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 83.6200567216996,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 83.6200567216996,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_07",
+      "hue_distance": 79.80472130687852,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_29",
+      "roles": [
+        "warning",
+        "error"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

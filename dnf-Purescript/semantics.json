@@ -1,0 +1,92 @@
+{
+  "roles": {
+    "background": "color_06",
+    "foreground": "color_32",
+    "primary": "color_14",
+    "secondary": "color_31",
+    "panel": "color_07",
+    "muted": "color_21",
+    "selection": "color_14",
+    "cursor": "color_31",
+    "warning": "color_26",
+    "error": "color_26",
+    "success": "color_30",
+    "info": "color_30",
+    "red": "color_26",
+    "green": "color_30",
+    "yellow": "color_26",
+    "blue": "color_14",
+    "magenta": "color_26",
+    "cyan": "color_30",
+    "black": "color_01",
+    "white": "color_32",
+    "keyword": "color_26",
+    "string": "color_02",
+    "number": "color_30",
+    "function": "color_11",
+    "type": "color_25",
+    "operator": "color_20",
+    "constant": "color_28",
+    "comment": "color_21"
+  },
+  "findings": [
+    {
+      "role": "warning",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_26",
+      "hue_distance": 122.85739481780126,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_26",
+      "hue_distance": 67.85739481780126,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 90.53483494251941,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_26",
+      "hue_distance": 67.85739481780126,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 90.53483494251941,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "yellow",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_26",
+      "hue_distance": 132.85739481780126,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_26",
+      "roles": [
+        "warning",
+        "error"
+      ]
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_30",
+      "roles": [
+        "success",
+        "info"
+      ]
+    }
+  ]
+}

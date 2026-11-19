@@ -1,0 +1,251 @@
+<!doctype html><html data-theme-mode="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aptlantis-Racket</title><style>
+body { margin:0; font:14px/1.5 system-ui,sans-serif;background:var(--b3-theme-background,#fff);color:var(--b3-theme-on-background,#000); }
+.specimen-note { padding:12px 20px;background:#18212a;color:#f0f0f0; }
+.specimen { display:grid;grid-template-columns:210px minmax(0,1fr);min-height:900px; }
+.specimen aside { padding:14px; } .specimen main { min-width:0;padding:20px; }
+.b3-list-item { padding:7px 10px;list-style:none;display:flex;gap:8px;border-radius:4px; }
+.b3-list-item__text { flex:1; } .layout-tab-bar { display:flex;gap:6px;margin-bottom:20px; }
+.layout-tab-bar .item,.toolbar__item,.dock__item,.b3-menu__item { padding:7px 12px;border-radius:4px; }
+.protyle-wysiwyg [data-type="NodeHeading"] { margin:16px 0 8px;font-weight:600; }
+.h1 { font-size:28px; } .h2 { font-size:23px; } .h3 { font-size:19px; }
+.protyle-wysiwyg p { margin:12px 0; }
+.protyle-wysiwyg table { width:100%; } .protyle-wysiwyg td,.protyle-wysiwyg th { border:1px solid;padding:6px;text-align:left; }
+.protyle-wysiwyg .bq,.callout,[data-type="NodeBlockQueryEmbed"],.av__gallery-item { margin:14px 0;padding:12px;border:1px solid; }
+.protyle-wysiwyg pre { padding:14px;white-space:pre-wrap;overflow-wrap:anywhere; }
+.b3-text-field,.b3-button { padding:8px;margin:6px 6px 6px 0; }
+.av__row { display:flex;gap:20px;padding:8px; } .av__gallery-item { max-width:340px; }
+.b3-dialog__container,.b3-menu { padding:12px;margin-top:14px; }
+.specimen-unrelated { color:rgb(1,2,3);background:rgb(244,245,246);padding:10px; }
+@media(max-width:700px) { .specimen { grid-template-columns:140px minmax(0,1fr); } .specimen main { padding:10px; } }
+</style><style id="theme">:root {
+  --apt-background: #011036;
+  --apt-foreground: #FEFEFE;
+  --apt-panel: #0E1C36;
+  --apt-elevated: #172641;
+  --apt-muted: #FF5142;
+  --apt-primary: #FF5142;
+  --apt-secondary: #7994C4;
+  --apt-selection: #5D0001;
+  --apt-selection-text: #FEFEFE;
+  --apt-border: #FB2B22;
+  --apt-warning: #FDD285;
+  --apt-error: #FF5142;
+  --apt-success: #FEEFBA;
+  --apt-info: #93CEF6;
+  --apt-keyword: #FB7C58;
+  --apt-string: #7994C4;
+  --apt-number: #17A6FA;
+  --apt-function: #FEEFBA;
+  --apt-type: #CF7293;
+  --apt-operator: #93CEF6;
+  --apt-constant: #508BFF;
+  --apt-comment: #FF5142;
+  --apt-primary-hover: #FF7969;
+  --apt-secondary-hover: #89A5D6;
+  --apt-warning-hover: #FFE8C0;
+  --apt-error-hover: #FF7969;
+  --apt-success-hover: #FFFCF0;
+  --apt-info-hover: #B5DEFB;
+  --apt-primary-pressed: #FF5142;
+  --apt-secondary-pressed: #7A94C4;
+  --apt-warning-pressed: #EBC073;
+  --apt-error-pressed: #FF5142;
+  --apt-success-pressed: #ECDDA8;
+  --apt-info-pressed: #82BCE4;
+  --apt-primary-subdued: #EE5F4F;
+  --apt-secondary-subdued: #8094B9;
+  --apt-warning-subdued: #D3B47D;
+  --apt-error-subdued: #EE5F4F;
+  --apt-success-subdued: #D9CEA8;
+  --apt-info-subdued: #82ACC9;
+  --apt-foreground-on-panel: #FEFEFE;
+  --apt-foreground-on-elevated: #FEFEFE;
+  --apt-muted-on-panel: #FF3026;
+  --apt-muted-on-elevated: #FF5142;
+  --apt-primary-on-panel: #FF3026;
+  --apt-primary-on-elevated: #FF5142;
+  --apt-keyword-on-panel: #FB7C58;
+  --apt-keyword-on-elevated: #FB7C58;
+  --apt-string-on-panel: #6D88B7;
+  --apt-string-on-elevated: #7994C4;
+  --apt-number-on-panel: #17A6FA;
+  --apt-number-on-elevated: #17A6FA;
+  --apt-function-on-panel: #FEEFBA;
+  --apt-function-on-elevated: #FEEFBA;
+  --apt-type-on-panel: #C56989;
+  --apt-type-on-elevated: #CF7293;
+  --apt-operator-on-panel: #93CEF6;
+  --apt-operator-on-elevated: #93CEF6;
+  --apt-constant-on-panel: #4480F9;
+  --apt-constant-on-elevated: #508BFF;
+  --apt-comment-on-panel: #FF3026;
+  --apt-comment-on-elevated: #FF5142;
+}
+html[data-theme-mode='dark'] {
+ --apt-siyuan-document:var(--apt-background);
+ --apt-siyuan-panel:var(--apt-panel);
+ --apt-siyuan-raised:var(--apt-elevated);
+ --apt-siyuan-body:var(--apt-foreground);
+ --apt-siyuan-heading:var(--apt-foreground);
+ --apt-siyuan-subheading:var(--apt-secondary);
+ --apt-siyuan-minor-heading:var(--apt-type);
+ --apt-siyuan-metadata:var(--apt-muted);
+ --apt-siyuan-link:var(--apt-primary);
+ --apt-siyuan-reference:var(--apt-secondary);
+ --apt-siyuan-code:var(--apt-constant);
+ --apt-siyuan-border:var(--apt-border);
+ --apt-siyuan-selected:var(--apt-selection);
+ --apt-siyuan-selected-text:var(--apt-selection-text);
+ --apt-siyuan-hover:var(--apt-primary-hover);
+ --apt-siyuan-pressed:var(--apt-primary-pressed);
+ --apt-siyuan-warning:var(--apt-warning);
+ --apt-siyuan-error:var(--apt-error);
+ --apt-siyuan-success:var(--apt-success);
+ --apt-siyuan-info:var(--apt-info);
+ --apt-siyuan-on-primary:var(--apt-background);
+ --b3-theme-background:var(--apt-siyuan-document);
+ --b3-body-background:var(--apt-siyuan-document);
+ --b3-theme-surface:var(--apt-siyuan-panel);
+ --b3-theme-surface-light:var(--apt-siyuan-raised);
+ --b3-theme-on-background:var(--apt-siyuan-body);
+ --b3-theme-on-surface:var(--apt-siyuan-metadata);
+ --b3-theme-on-surface-light:var(--apt-siyuan-metadata);
+ --b3-theme-on-surface-lighter:var(--apt-siyuan-metadata);
+ --b3-theme-primary:var(--apt-siyuan-link);
+ --b3-theme-on-primary:var(--apt-siyuan-on-primary);
+ --b3-theme-primary-light:var(--apt-siyuan-selected);
+ --b3-theme-primary-lighter:var(--apt-siyuan-selected);
+ --b3-theme-primary-lightest:var(--apt-siyuan-selected);
+ --b3-theme-secondary:var(--apt-siyuan-reference);
+ --b3-theme-error:var(--apt-siyuan-error);
+ --b3-theme-success:var(--apt-siyuan-success);
+ --b3-border-color:var(--apt-siyuan-border);
+ --b3-protyle-code-background:var(--apt-siyuan-panel);
+ --b3-protyle-inline-code-color:var(--apt-siyuan-code);
+ --b3-protyle-inline-blockref-color:var(--apt-siyuan-reference);
+ --b3-protyle-inline-link-color:var(--apt-siyuan-link);
+ --b3-protyle-inline-tag-color:var(--apt-siyuan-metadata);
+ --b3-list-hover:var(--apt-siyuan-raised);
+ --b3-list-background:var(--apt-siyuan-selected);
+ --b3-toolbar-color:var(--apt-siyuan-metadata);
+ --b3-toolbar-hover:var(--apt-siyuan-raised);
+ --b3-menu-background:var(--apt-siyuan-raised);
+ --b3-menu-icon-color:var(--apt-siyuan-metadata);
+ --b3-table-even-background:var(--apt-siyuan-panel);
+ --b3-protyle-code-linenumber-hl:var(--apt-siyuan-metadata);
+ --b3-card-warning-color:var(--apt-siyuan-warning);
+ --b3-card-warning-background:var(--apt-siyuan-panel);
+ --b3-card-error-color:var(--apt-siyuan-error);
+ --b3-card-error-background:var(--apt-siyuan-panel);
+ --b3-card-success-color:var(--apt-siyuan-success);
+ --b3-card-success-background:var(--apt-siyuan-panel);
+ --b3-card-info-color:var(--apt-siyuan-info);
+ --b3-card-info-background:var(--apt-siyuan-panel);
+}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-document);}
+html[data-theme-mode='dark'] :is(.layout__dockl, .layout__dockr, .layout__dockb) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);}
+html[data-theme-mode='dark'] :is(.b3-dialog__container, .b3-menu) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeHeading"].h1) { color:var(--apt-siyuan-heading);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeHeading"].h2) { color:var(--apt-siyuan-subheading);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeHeading"].h3) { color:var(--apt-siyuan-minor-heading);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeHeading"].h4, .protyle-wysiwyg [data-type="NodeHeading"].h5, .protyle-wysiwyg [data-type="NodeHeading"].h6) { color:var(--apt-siyuan-metadata);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg a, .protyle-wysiwyg [data-type~="a"]) { color:var(--apt-siyuan-link);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type~="block-ref"], .protyle-wysiwyg [data-type~="file-annotation-ref"]) { color:var(--apt-siyuan-reference);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg .protyle-attr, .protyle-background__tags, .protyle-breadcrumb) { color:var(--apt-siyuan-metadata);}
+html[data-theme-mode='dark'] :is(.file-tree .b3-list-item) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);}
+html[data-theme-mode='dark'] :is(.file-tree [data-type="navigation-root"] > .b3-list-item__text) { color:var(--apt-siyuan-subheading);font-weight:600;}
+html[data-theme-mode='dark'] :is(.file-tree .b3-list-item__toggle, .file-tree .b3-list-item__meta) { color:var(--apt-siyuan-metadata);}
+html[data-theme-mode='dark'] :is(.sy__file [data-type="navigation-file"]:not([data-count="0"]) > .b3-list-item__toggle) { color:var(--apt-siyuan-reference);}
+html[data-theme-mode='dark'] :is(.file-tree .b3-list-item:hover) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.file-tree .b3-list-item--focus, .file-tree .b3-list-item--focus:hover) { color:var(--apt-siyuan-selected-text);background-color:var(--apt-siyuan-selected);box-shadow:inset 2px 0 var(--apt-siyuan-link);}
+html[data-theme-mode='dark'] :is(.file-tree .b3-list-item--focus > .b3-list-item__text, .file-tree .b3-list-item--focus > .b3-list-item__meta, .file-tree .b3-list-item--focus > .b3-list-item__toggle, .sy__file [data-type="navigation-file"].b3-list-item--focus > .b3-list-item__toggle) { color:var(--apt-siyuan-selected-text);}
+html[data-theme-mode='dark'] :is(.layout-tab-bar .item) { color:var(--apt-siyuan-metadata);background-color:var(--apt-siyuan-panel);}
+html[data-theme-mode='dark'] :is(.layout-tab-bar .item:hover) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.layout__wnd--active .layout-tab-bar .item--focus) { color:var(--apt-siyuan-selected-text);background-color:var(--apt-siyuan-selected);box-shadow:inset 0 -2px var(--apt-siyuan-link);}
+html[data-theme-mode='dark'] :is(.toolbar, .dock) { color:var(--apt-siyuan-metadata);background-color:var(--apt-siyuan-document);}
+html[data-theme-mode='dark'] :is(.toolbar__item:hover, .dock__item:hover, .b3-menu__item:hover) { color:var(--apt-siyuan-hover);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.toolbar__item:active, .dock__item:active, .b3-menu__item:active) { color:var(--apt-siyuan-pressed);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.dock__item--active) { color:var(--apt-siyuan-link);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.b3-text-field, .b3-select, .b3-button--outline) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);border-color:var(--apt-siyuan-border);}
+html[data-theme-mode='dark'] :is(.b3-button:not(.b3-button--outline):not(.b3-button--cancel):not(.b3-button--text)) { color:var(--apt-siyuan-selected-text);background-color:var(--apt-siyuan-selected);}
+html[data-theme-mode='dark'] :is(.b3-button--outline:hover, .b3-button--cancel:hover, .b3-button--text:hover) { color:var(--apt-siyuan-hover);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeTable"] table) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-document);border-collapse:collapse;}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeTable"] :is(td, th)) { color:var(--apt-siyuan-body);border-color:var(--apt-siyuan-border);padding:.5em .65em;overflow-wrap:anywhere;}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeTable"] tbody tr:nth-child(even)) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeTable"] tbody tr:nth-child(odd)) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-document);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeTable"] th) { color:var(--apt-siyuan-subheading);background-color:var(--apt-siyuan-raised);font-weight:600;}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg span[data-type~="code"], .protyle-wysiwyg code:not(.hljs)) { color:var(--apt-siyuan-code);background-color:var(--apt-siyuan-panel);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeCodeBlock"], .protyle-wysiwyg .hljs) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg .bq, .protyle-wysiwyg blockquote) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);border-inline-start:3px solid var(--apt-siyuan-reference);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg .callout) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-raised);border-inline-start:3px solid var(--apt-siyuan-info);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg [data-type="NodeBlockQueryEmbed"]) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);border-color:var(--apt-siyuan-border);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg .av) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-document);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg .av__row--header) { color:var(--apt-siyuan-metadata);background-color:var(--apt-siyuan-raised);}
+html[data-theme-mode='dark'] :is(.protyle-wysiwyg .av__gallery-item) { color:var(--apt-siyuan-body);background-color:var(--apt-siyuan-panel);border-color:var(--apt-siyuan-border);}
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-keyword { color:var(--apt-keyword-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-selector-tag { color:var(--apt-keyword-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-meta { color:var(--apt-keyword-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-string { color:var(--apt-string-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-regexp { color:var(--apt-string-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-addition { color:var(--apt-success); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-number { color:var(--apt-number-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-literal { color:var(--apt-constant-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-symbol { color:var(--apt-constant-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-built_in { color:var(--apt-type-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-type { color:var(--apt-type-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-title.class_ { color:var(--apt-type-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-title.function_ { color:var(--apt-function-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-title { color:var(--apt-function-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-attr { color:var(--apt-type-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-attribute { color:var(--apt-type-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-params { color:var(--apt-foreground-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-variable { color:var(--apt-foreground-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-operator { color:var(--apt-operator-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-punctuation { color:var(--apt-muted-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-comment { color:var(--apt-comment-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-quote { color:var(--apt-comment-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-doctag { color:var(--apt-info); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-deletion { color:var(--apt-error); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-section { color:var(--apt-function-on-panel); }
+html[data-theme-mode='dark'] .protyle-wysiwyg .hljs-bullet { color:var(--apt-operator-on-panel); }
+html[data-theme-mode='dark'] :is(.b3-text-field, .b3-select, .b3-button, .b3-menu__item, .toolbar__item, .dock__item):focus-visible,
+html[data-theme-mode='dark'] .protyle-wysiwyg :is(a, [data-type~="a"], [data-type~="block-ref"]):focus-visible { outline:2px solid var(--apt-siyuan-link);outline-offset:2px; }
+html[data-theme-mode='dark'] .protyle-wysiwyg ::selection { background:var(--apt-siyuan-selected);color:var(--apt-siyuan-selected-text); }
+html[data-theme-mode='dark'] .protyle-wysiwyg :is(a, [data-type~="a"]):hover { color:var(--apt-siyuan-hover); }
+html[data-theme-mode='dark'] .protyle-wysiwyg :is(a, [data-type~="a"]):active { color:var(--apt-siyuan-pressed); }
+</style><body><div class="specimen-note">Aptlantis-Racket · Authored browser specimen; native SiYuan acceptance pending.</div><div class="specimen"><aside class="layout__dockl file-tree sy__file">
+<strong>Documents</strong><ul class="b3-list b3-list--background">
+<li class="b3-list-item" data-type="navigation-root"><span class="b3-list-item__text">City Hall</span></li>
+<li class="b3-list-item" data-type="navigation-file" data-count="3"><span class="b3-list-item__toggle">›</span><span class="b3-list-item__text">Standards</span></li>
+<li class="b3-list-item" id="tree-hover" data-type="navigation-file" data-count="0"><span class="b3-list-item__text">Adoption guide</span></li>
+<li class="b3-list-item b3-list-item--focus" id="tree-selected" data-type="navigation-file" data-count="3"><span class="b3-list-item__toggle">›</span><span class="b3-list-item__text">Overview</span><span class="b3-list-item__meta">3</span></li></ul>
+<div class="dock"><button class="dock__item dock__item--active">Files</button></div>
+<div class="b3-menu"><div class="b3-menu__item" tabindex="0">Open reference</div></div></aside>
+<main class="layout__wnd--active"><div class="layout-tab-bar"><div class="item">Schema reference</div><div class="item item--focus">Overview</div></div>
+<div class="toolbar"><button class="toolbar__item" id="toolbar-hover">Document actions</button></div>
+<article class="protyle-wysiwyg">
+<div class="h1" data-type="NodeHeading">Workspace Governance</div>
+<p>The governance standard defines how projects, standards, and shared services relate to the workspace.</p>
+<div class="protyle-attr">Candidate v0.2.7 · implementation metadata</div>
+<div class="h2" data-type="NodeHeading">Document suite</div>
+<p><a id="reference-link" href="#details">Read the adoption guide</a> · <span data-type="block-ref">Governance reference</span> · <span data-type="code">WGS.manifest.toml</span></p>
+<div data-type="NodeTable"><table><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody>
+<tr><td><span data-type="code">Workspace-Governance-Standard.md</span></td><td>Primary specification</td></tr>
+<tr><td>Manifest conventions</td><td>Machine-readable records</td></tr>
+<tr><td style="text-align:right">32</td><td>Preserved canonical colors</td></tr>
+<tr><td>Source identity and provenance</td><td>Verified recovery evidence</td></tr></tbody></table></div>
+<div class="h3" data-type="NodeHeading">Implementation note</div>
+<div class="bq">Agent orientation begins with inherited instructions and workspace manifests.</div>
+<div class="callout">Information: repository Markdown remains authoritative.</div>
+<div data-type="NodeCodeBlock"><pre class="hljs"><span class="hljs-comment">// Preserve canonical identity</span>
+<span class="hljs-keyword">const</span> <span class="hljs-title function_">validate</span> = (<span class="hljs-params">palette</span>) =&gt; <span class="hljs-number">32</span>;
+<span class="hljs-attr">name</span>: <span class="hljs-string">"Aptlantis"</span>, <span class="hljs-literal">true</span>, <span class="hljs-type">Theme</span>
+<span class="hljs-addition">+ preserved</span> <span class="hljs-deletion">- invalid</span></pre></div>
+<div data-type="NodeBlockQueryEmbed">Embedded reference · document preview</div>
+<div class="av"><div class="av__row av__row--header">Standard　 Version　 Lifecycle</div><div class="av__row">WGS　 v0.2.7　 Active Core</div>
+<div class="av__gallery-item"><strong>Workspace Governance</strong><p>Active Core</p><span class="protyle-attr">Version v0.2.7</span></div></div>
+<div class="h4" data-type="NodeHeading" id="details">Supporting details</div>
+<p><span style="color:#AABBCC" id="explicit-color">User-selected text color</span></p></article>
+<div class="b3-dialog__container"><label>Find document <input class="b3-text-field" id="focus-input" value="Governance"></label><button class="b3-button b3-button--outline">Search</button><button class="b3-button">Apply</button></div>
+<section class="specimen-unrelated"><button id="unrelated-button">Unrelated plugin control</button><input id="unrelated-input" value="Unrelated input"><table><tr><th id="unrelated-heading">Unrelated table</th></tr></table></section>
+</main></div></body></html>

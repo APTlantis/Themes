@@ -1,0 +1,63 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-R",
+  "variant": "dark",
+  "source_sha256": "e3fd248bea9ba7a6c69ba23e084fc5f5c5206b103c5bf49c85e2adf28c0e4116",
+  "theme_identity": {
+    "version": 2,
+    "prefix": "dnf",
+    "slug": "r",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 2
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/dnf-r-windows-terminal-files.json",
+    "siyuan": "siyuan/dnf-r-siyuan-files.json",
+    "typora": "typora/dnf-r-typora-files.json",
+    "powerpoint": "powerpoint/dnf-r-powerpoint-files.json",
+    "alacritty": "alacritty/dnf-r-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/dnf-r-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/dnf-r-sublime-text-files.json",
+    "svg": "svg/dnf-r-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/dnf-r-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/dnf-r-data-visualization-files.json",
+    "website": "website/dnf-r-website-files.json",
+    "kmindz": "kmindz/dnf-r-kmindz-files.json",
+    "markdown": "markdown/dnf-r-markdown-files.json",
+    "codemirror5": "codemirror5/dnf-r-codemirror5-files.json",
+    "codemirror6": "codemirror6/dnf-r-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_15",
+      "hue_distance": 67.92601369954286,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

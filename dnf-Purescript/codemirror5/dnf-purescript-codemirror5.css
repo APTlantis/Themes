@@ -1,0 +1,74 @@
+.cm-s-dnf-purescript {
+ --apt-background: #051148;
+ --apt-foreground: #FEFEFE;
+ --apt-panel: #132045;
+ --apt-elevated: #1C2A51;
+ --apt-muted: #A87EFF;
+ --apt-primary: #6393FF;
+ --apt-secondary: #F7CFFB;
+ --apt-selection: #01105E;
+ --apt-selection-text: #FEFEFE;
+ --apt-border: #9869F2;
+ --apt-warning: #E974FB;
+ --apt-error: #E974FB;
+ --apt-success: #AFDEFB;
+ --apt-info: #AFDEFB;
+ --apt-keyword: #E974FB;
+ --apt-string: #8899B9;
+ --apt-number: #AFDEFB;
+ --apt-function: #768EFF;
+ --apt-type: #49A1F5;
+ --apt-operator: #BA72FF;
+ --apt-constant: #C3A3FB;
+ --apt-comment: #A87EFF;
+ --apt-cursor: #2F69FF;
+ --apt-active-line: #132045;
+ --apt-search-match: #01105E;
+ --apt-search-text: #FEFEFE;
+ --apt-matching-bracket: #6393FF;
+ --apt-invalid: #E974FB;
+ --apt-link: #6393FF;
+ --apt-tag: #E974FB;
+ --apt-attribute: #49A1F5;
+ --apt-property: #FEFEFE;
+ --apt-variable: #FEFEFE;
+ --apt-meta: #A87EFF;
+ --apt-heading: #6393FF;
+ --apt-emphasis: #FEFEFE;
+ --apt-strong: #FEFEFE;
+ --apt-inserted: #AFDEFB;
+ --apt-deleted: #E974FB;
+}
+.cm-s-dnf-purescript.CodeMirror{background:var(--apt-background);color:var(--apt-foreground)}
+.cm-s-dnf-purescript .CodeMirror-gutters{background:var(--apt-panel);color:var(--apt-muted);border-color:var(--apt-border)}
+.cm-s-dnf-purescript .CodeMirror-linenumber{color:var(--apt-muted)}.cm-s-dnf-purescript .CodeMirror-cursor{border-left-color:var(--apt-cursor)}
+.cm-s-dnf-purescript .CodeMirror-selected{background:var(--apt-selection)}.cm-s-dnf-purescript .CodeMirror-line .CodeMirror-selectedtext{color:var(--apt-selection-text)}
+.cm-s-dnf-purescript .CodeMirror-activeline-background{background:var(--apt-active-line)}.cm-s-dnf-purescript .CodeMirror-activeline-gutter{background:var(--apt-active-line)}
+.cm-s-dnf-purescript .CodeMirror-line .cm-searching{background:var(--apt-search-match);color:var(--apt-search-text)}
+.cm-s-dnf-purescript .CodeMirror-matchingbracket{color:var(--apt-matching-bracket);outline:1px solid var(--apt-border)}
+.cm-s-dnf-purescript .CodeMirror-dialog{background:var(--apt-elevated);color:var(--apt-foreground);border-color:var(--apt-border)}
+.cm-s-dnf-purescript .CodeMirror-dialog input{background:var(--apt-panel);color:var(--apt-foreground);border:1px solid var(--apt-border)}
+.cm-s-dnf-purescript .CodeMirror-hints{background:#1C2A51;color:#FEFEFE;border-color:#9869F2}
+.cm-s-dnf-purescript .CodeMirror-hints .CodeMirror-hint{color:var(--apt-foreground)}
+.cm-s-dnf-purescript .CodeMirror-hints .CodeMirror-hint-active{background:#01105E;color:#FEFEFE}
+.cm-s-dnf-purescript ::selection{background:var(--apt-selection);color:var(--apt-selection-text)}
+.cm-s-dnf-purescript .cm-keyword{color:var(--apt-keyword)}
+.cm-s-dnf-purescript .cm-string{color:var(--apt-string)}
+.cm-s-dnf-purescript .cm-number{color:var(--apt-number)}
+.cm-s-dnf-purescript .cm-comment{color:var(--apt-comment)}
+.cm-s-dnf-purescript .cm-def{color:var(--apt-function)}
+.cm-s-dnf-purescript .cm-type{color:var(--apt-type)}
+.cm-s-dnf-purescript .cm-operator{color:var(--apt-operator)}
+.cm-s-dnf-purescript .cm-atom{color:var(--apt-constant)}
+.cm-s-dnf-purescript .cm-tag{color:var(--apt-tag)}
+.cm-s-dnf-purescript .cm-attribute{color:var(--apt-attribute)}
+.cm-s-dnf-purescript .cm-property{color:var(--apt-property)}
+.cm-s-dnf-purescript .cm-variable{color:var(--apt-variable)}
+.cm-s-dnf-purescript .cm-meta{color:var(--apt-meta)}
+.cm-s-dnf-purescript .cm-link{color:var(--apt-link)}
+.cm-s-dnf-purescript .cm-header{color:var(--apt-heading)}
+.cm-s-dnf-purescript .cm-em{color:var(--apt-emphasis)}
+.cm-s-dnf-purescript .cm-strong{color:var(--apt-strong)}
+.cm-s-dnf-purescript .cm-error{color:var(--apt-invalid)}
+.cm-s-dnf-purescript .cm-positive{color:var(--apt-inserted)}
+.cm-s-dnf-purescript .cm-negative{color:var(--apt-deleted)}

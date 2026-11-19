@@ -1,0 +1,78 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Qbasic",
+  "variant": "dark",
+  "source_sha256": "c0edd70ca67f2d8ecd0c38486902d30d305d17de1750a14173026ce15e7c9cbc",
+  "theme_identity": {
+    "version": 2,
+    "prefix": "dnf",
+    "slug": "qbasic",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 2
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/dnf-qbasic-windows-terminal-files.json",
+    "siyuan": "siyuan/dnf-qbasic-siyuan-files.json",
+    "typora": "typora/dnf-qbasic-typora-files.json",
+    "powerpoint": "powerpoint/dnf-qbasic-powerpoint-files.json",
+    "alacritty": "alacritty/dnf-qbasic-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/dnf-qbasic-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/dnf-qbasic-sublime-text-files.json",
+    "svg": "svg/dnf-qbasic-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/dnf-qbasic-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/dnf-qbasic-data-visualization-files.json",
+    "website": "website/dnf-qbasic-website-files.json",
+    "kmindz": "kmindz/dnf-qbasic-kmindz-files.json",
+    "markdown": "markdown/dnf-qbasic-markdown-files.json",
+    "codemirror5": "codemirror5/dnf-qbasic-codemirror5-files.json",
+    "codemirror6": "codemirror6/dnf-qbasic-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 61.19602607813091,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 61.19602607813091,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_30",
+      "roles": [
+        "warning",
+        "success"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

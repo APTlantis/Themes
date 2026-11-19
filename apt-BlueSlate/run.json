@@ -1,0 +1,84 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Blueslate",
+  "variant": "dark",
+  "source_sha256": "b1cfd3292802fd0b15d04099a405234ae09a9864fae540f0e05b256f91f968bc",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "blueslate",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-blueslate-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-blueslate-siyuan-files.json",
+    "typora": "typora/apt-blueslate-typora-files.json",
+    "powerpoint": "powerpoint/apt-blueslate-powerpoint-files.json",
+    "alacritty": "alacritty/apt-blueslate-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-blueslate-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-blueslate-sublime-text-files.json",
+    "svg": "svg/apt-blueslate-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-blueslate-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-blueslate-data-visualization-files.json",
+    "website": "website/apt-blueslate-website-files.json",
+    "kmindz": "kmindz/apt-blueslate-kmindz-files.json",
+    "markdown": "markdown/apt-blueslate-markdown-files.json",
+    "codemirror5": "codemirror5/apt-blueslate-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-blueslate-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_20",
+      "hue_distance": 46.26938556730178,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 56.76660590936237,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_20",
+      "hue_distance": 46.26938556730178,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 56.76660590936237,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

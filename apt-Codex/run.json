@@ -1,0 +1,71 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Codex",
+  "variant": "dark",
+  "source_sha256": "40ef1ed719544570b16f6d7e0ee1db2c40c6560670771bfbafd603a7cc8ef2f0",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "codex",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-codex-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-codex-siyuan-files.json",
+    "typora": "typora/apt-codex-typora-files.json",
+    "powerpoint": "powerpoint/apt-codex-powerpoint-files.json",
+    "alacritty": "alacritty/apt-codex-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-codex-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-codex-sublime-text-files.json",
+    "svg": "svg/apt-codex-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-codex-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-codex-data-visualization-files.json",
+    "website": "website/apt-codex-website-files.json",
+    "kmindz": "kmindz/apt-codex-kmindz-files.json",
+    "markdown": "markdown/apt-codex-markdown-files.json",
+    "codemirror5": "codemirror5/apt-codex-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-codex-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "yellow",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_22",
+      "hue_distance": 38.88593599891436,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_22",
+      "roles": [
+        "warning",
+        "error"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

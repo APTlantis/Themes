@@ -1,0 +1,99 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Clojure",
+  "variant": "dark",
+  "source_sha256": "83ca57460576f17cd23ae0deb00a8b739609966c4aae64db204d934fd04fe65d",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "clojure",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-clojure-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-clojure-siyuan-files.json",
+    "typora": "typora/apt-clojure-typora-files.json",
+    "powerpoint": "powerpoint/apt-clojure-powerpoint-files.json",
+    "alacritty": "alacritty/apt-clojure-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-clojure-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-clojure-sublime-text-files.json",
+    "svg": "svg/apt-clojure-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-clojure-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-clojure-data-visualization-files.json",
+    "website": "website/apt-clojure-website-files.json",
+    "kmindz": "kmindz/apt-clojure-kmindz-files.json",
+    "markdown": "markdown/apt-clojure-markdown-files.json",
+    "codemirror5": "codemirror5/apt-clojure-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-clojure-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "warning",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 52.03907536642254,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 107.03907536642254,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 107.03907536642254,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "yellow",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 42.03907536642254,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_21",
+      "hue_distance": 59.15374342181343,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_29",
+      "roles": [
+        "warning",
+        "error"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

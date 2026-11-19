@@ -1,0 +1,106 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Ruby",
+  "variant": "dark",
+  "source_sha256": "00c500fa2bec70d02de227bd8a1542e5edefd9e3f3abae0ecc01e128e3b589b8",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "ruby",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-ruby-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-ruby-siyuan-files.json",
+    "typora": "typora/apt-ruby-typora-files.json",
+    "powerpoint": "powerpoint/apt-ruby-powerpoint-files.json",
+    "alacritty": "alacritty/apt-ruby-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-ruby-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-ruby-sublime-text-files.json",
+    "svg": "svg/apt-ruby-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-ruby-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-ruby-data-visualization-files.json",
+    "website": "website/apt-ruby-website-files.json",
+    "kmindz": "kmindz/apt-ruby-kmindz-files.json",
+    "markdown": "markdown/apt-ruby-markdown-files.json",
+    "codemirror5": "codemirror5/apt-ruby-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-ruby-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 45.36039782656283,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "info",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 130.36039782656283,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 45.36039782656283,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "blue",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_02",
+      "hue_distance": 113.31850151574872,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_02",
+      "hue_distance": 53.318501515748665,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "cyan",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 105.36039782656283,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_30",
+      "roles": [
+        "success",
+        "info"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

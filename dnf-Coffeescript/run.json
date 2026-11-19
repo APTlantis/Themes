@@ -1,0 +1,92 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Coffeescript",
+  "variant": "dark",
+  "source_sha256": "66f1a75affeda22b0c93728dd3dcec98a90a5a8e2e5c6132ef5f31aeaaa946e0",
+  "theme_identity": {
+    "version": 2,
+    "prefix": "dnf",
+    "slug": "coffeescript",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 2
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/dnf-coffeescript-windows-terminal-files.json",
+    "siyuan": "siyuan/dnf-coffeescript-siyuan-files.json",
+    "typora": "typora/dnf-coffeescript-typora-files.json",
+    "powerpoint": "powerpoint/dnf-coffeescript-powerpoint-files.json",
+    "alacritty": "alacritty/dnf-coffeescript-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/dnf-coffeescript-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/dnf-coffeescript-sublime-text-files.json",
+    "svg": "svg/dnf-coffeescript-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/dnf-coffeescript-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/dnf-coffeescript-data-visualization-files.json",
+    "website": "website/dnf-coffeescript-website-files.json",
+    "kmindz": "kmindz/dnf-coffeescript-kmindz-files.json",
+    "markdown": "markdown/dnf-coffeescript-markdown-files.json",
+    "codemirror5": "codemirror5/dnf-coffeescript-codemirror5-files.json",
+    "codemirror6": "codemirror6/dnf-coffeescript-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "info",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_22",
+      "hue_distance": 110.94468395300623,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "blue",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_20",
+      "hue_distance": 125.18008569015205,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_20",
+      "hue_distance": 65.18008569015205,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "cyan",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_22",
+      "hue_distance": 85.94468395300623,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_22",
+      "roles": [
+        "success",
+        "info"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

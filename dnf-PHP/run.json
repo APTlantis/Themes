@@ -1,0 +1,63 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Php",
+  "variant": "dark",
+  "source_sha256": "a6a444616ed92dc313074099dfcea2c71a135f1a2023ce1358c3768414f5a995",
+  "theme_identity": {
+    "version": 2,
+    "prefix": "dnf",
+    "slug": "php",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 2
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/dnf-php-windows-terminal-files.json",
+    "siyuan": "siyuan/dnf-php-siyuan-files.json",
+    "typora": "typora/dnf-php-typora-files.json",
+    "powerpoint": "powerpoint/dnf-php-powerpoint-files.json",
+    "alacritty": "alacritty/dnf-php-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/dnf-php-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/dnf-php-sublime-text-files.json",
+    "svg": "svg/dnf-php-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/dnf-php-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/dnf-php-data-visualization-files.json",
+    "website": "website/dnf-php-website-files.json",
+    "kmindz": "kmindz/dnf-php-kmindz-files.json",
+    "markdown": "markdown/dnf-php-markdown-files.json",
+    "codemirror5": "codemirror5/dnf-php-codemirror5-files.json",
+    "codemirror6": "codemirror6/dnf-php-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "cyan",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_02",
+      "hue_distance": 59.05202261636998,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

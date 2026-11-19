@@ -1,0 +1,77 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Powershell",
+  "variant": "dark",
+  "source_sha256": "ff8e8888352b99bf0f2da90c9f623e77e23205d10cf382a82b35b253d3fe8b98",
+  "theme_identity": {
+    "version": 2,
+    "prefix": "dnf",
+    "slug": "powershell",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 2
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/dnf-powershell-windows-terminal-files.json",
+    "siyuan": "siyuan/dnf-powershell-siyuan-files.json",
+    "typora": "typora/dnf-powershell-typora-files.json",
+    "powerpoint": "powerpoint/dnf-powershell-powerpoint-files.json",
+    "alacritty": "alacritty/dnf-powershell-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/dnf-powershell-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/dnf-powershell-sublime-text-files.json",
+    "svg": "svg/dnf-powershell-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/dnf-powershell-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/dnf-powershell-data-visualization-files.json",
+    "website": "website/dnf-powershell-website-files.json",
+    "kmindz": "kmindz/dnf-powershell-kmindz-files.json",
+    "markdown": "markdown/dnf-powershell-markdown-files.json",
+    "codemirror5": "codemirror5/dnf-powershell-codemirror5-files.json",
+    "codemirror6": "codemirror6/dnf-powershell-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_20",
+      "hue_distance": 50.35382860541472,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_20",
+      "hue_distance": 50.35382860541472,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_17",
+      "hue_distance": 65.13403436024618,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

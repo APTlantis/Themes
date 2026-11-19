@@ -1,0 +1,74 @@
+.cm-s-apt-cobol {
+ --apt-background: #09153C;
+ --apt-foreground: #FBFCFB;
+ --apt-panel: #17213C;
+ --apt-elevated: #202B47;
+ --apt-muted: #749CD8;
+ --apt-primary: #7198ED;
+ --apt-secondary: #ADD9EC;
+ --apt-selection: #0D1D42;
+ --apt-selection-text: #FBFCFB;
+ --apt-border: #6087C1;
+ --apt-warning: #ADD9EC;
+ --apt-error: #6397FF;
+ --apt-success: #ADD9EC;
+ --apt-info: #9ECEE7;
+ --apt-keyword: #92A5BD;
+ --apt-string: #8B98B5;
+ --apt-number: #8299C0;
+ --apt-function: #ADD9EC;
+ --apt-type: #639BF2;
+ --apt-operator: #A1BBCF;
+ --apt-constant: #629DD8;
+ --apt-comment: #749CD8;
+ --apt-cursor: #4D72C4;
+ --apt-active-line: #17213C;
+ --apt-search-match: #0D1D42;
+ --apt-search-text: #FBFCFB;
+ --apt-matching-bracket: #7198ED;
+ --apt-invalid: #6397FF;
+ --apt-link: #7198ED;
+ --apt-tag: #92A5BD;
+ --apt-attribute: #639BF2;
+ --apt-property: #FBFCFB;
+ --apt-variable: #FBFCFB;
+ --apt-meta: #749CD8;
+ --apt-heading: #7198ED;
+ --apt-emphasis: #FBFCFB;
+ --apt-strong: #FBFCFB;
+ --apt-inserted: #ADD9EC;
+ --apt-deleted: #6397FF;
+}
+.cm-s-apt-cobol.CodeMirror{background:var(--apt-background);color:var(--apt-foreground)}
+.cm-s-apt-cobol .CodeMirror-gutters{background:var(--apt-panel);color:var(--apt-muted);border-color:var(--apt-border)}
+.cm-s-apt-cobol .CodeMirror-linenumber{color:var(--apt-muted)}.cm-s-apt-cobol .CodeMirror-cursor{border-left-color:var(--apt-cursor)}
+.cm-s-apt-cobol .CodeMirror-selected{background:var(--apt-selection)}.cm-s-apt-cobol .CodeMirror-line .CodeMirror-selectedtext{color:var(--apt-selection-text)}
+.cm-s-apt-cobol .CodeMirror-activeline-background{background:var(--apt-active-line)}.cm-s-apt-cobol .CodeMirror-activeline-gutter{background:var(--apt-active-line)}
+.cm-s-apt-cobol .CodeMirror-line .cm-searching{background:var(--apt-search-match);color:var(--apt-search-text)}
+.cm-s-apt-cobol .CodeMirror-matchingbracket{color:var(--apt-matching-bracket);outline:1px solid var(--apt-border)}
+.cm-s-apt-cobol .CodeMirror-dialog{background:var(--apt-elevated);color:var(--apt-foreground);border-color:var(--apt-border)}
+.cm-s-apt-cobol .CodeMirror-dialog input{background:var(--apt-panel);color:var(--apt-foreground);border:1px solid var(--apt-border)}
+.cm-s-apt-cobol .CodeMirror-hints{background:#202B47;color:#FBFCFB;border-color:#6087C1}
+.cm-s-apt-cobol .CodeMirror-hints .CodeMirror-hint{color:var(--apt-foreground)}
+.cm-s-apt-cobol .CodeMirror-hints .CodeMirror-hint-active{background:#0D1D42;color:#FBFCFB}
+.cm-s-apt-cobol ::selection{background:var(--apt-selection);color:var(--apt-selection-text)}
+.cm-s-apt-cobol .cm-keyword{color:var(--apt-keyword)}
+.cm-s-apt-cobol .cm-string{color:var(--apt-string)}
+.cm-s-apt-cobol .cm-number{color:var(--apt-number)}
+.cm-s-apt-cobol .cm-comment{color:var(--apt-comment)}
+.cm-s-apt-cobol .cm-def{color:var(--apt-function)}
+.cm-s-apt-cobol .cm-type{color:var(--apt-type)}
+.cm-s-apt-cobol .cm-operator{color:var(--apt-operator)}
+.cm-s-apt-cobol .cm-atom{color:var(--apt-constant)}
+.cm-s-apt-cobol .cm-tag{color:var(--apt-tag)}
+.cm-s-apt-cobol .cm-attribute{color:var(--apt-attribute)}
+.cm-s-apt-cobol .cm-property{color:var(--apt-property)}
+.cm-s-apt-cobol .cm-variable{color:var(--apt-variable)}
+.cm-s-apt-cobol .cm-meta{color:var(--apt-meta)}
+.cm-s-apt-cobol .cm-link{color:var(--apt-link)}
+.cm-s-apt-cobol .cm-header{color:var(--apt-heading)}
+.cm-s-apt-cobol .cm-em{color:var(--apt-emphasis)}
+.cm-s-apt-cobol .cm-strong{color:var(--apt-strong)}
+.cm-s-apt-cobol .cm-error{color:var(--apt-invalid)}
+.cm-s-apt-cobol .cm-positive{color:var(--apt-inserted)}
+.cm-s-apt-cobol .cm-negative{color:var(--apt-deleted)}

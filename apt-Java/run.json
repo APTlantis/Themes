@@ -1,0 +1,106 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Java",
+  "variant": "dark",
+  "source_sha256": "dfb4dcdba8a87896e81b95d77335ad4bf723b5011f18d3e8aad8cddae58d9073",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "java",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-java-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-java-siyuan-files.json",
+    "typora": "typora/apt-java-typora-files.json",
+    "powerpoint": "powerpoint/apt-java-powerpoint-files.json",
+    "alacritty": "alacritty/apt-java-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-java-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-java-sublime-text-files.json",
+    "svg": "svg/apt-java-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-java-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-java-data-visualization-files.json",
+    "website": "website/apt-java-website-files.json",
+    "kmindz": "kmindz/apt-java-kmindz-files.json",
+    "markdown": "markdown/apt-java-markdown-files.json",
+    "codemirror5": "codemirror5/apt-java-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-java-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_32",
+      "hue_distance": 47.50057661563159,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "info",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_32",
+      "hue_distance": 132.5005766156316,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_32",
+      "hue_distance": 47.50057661563159,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "blue",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_02",
+      "hue_distance": 98.20787097187883,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_02",
+      "hue_distance": 38.20787097187883,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "cyan",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_32",
+      "hue_distance": 107.50057661563159,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_32",
+      "roles": [
+        "success",
+        "info"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

@@ -1,0 +1,63 @@
+{
+  "roles": {
+    "background": "color_04",
+    "foreground": "color_32",
+    "primary": "color_09",
+    "secondary": "color_30",
+    "panel": "color_05",
+    "muted": "color_19",
+    "selection": "color_09",
+    "cursor": "color_30",
+    "warning": "color_30",
+    "error": "color_24",
+    "success": "color_31",
+    "info": "color_31",
+    "red": "color_24",
+    "green": "color_31",
+    "yellow": "color_30",
+    "blue": "color_20",
+    "magenta": "color_23",
+    "cyan": "color_31",
+    "black": "color_01",
+    "white": "color_32",
+    "keyword": "color_25",
+    "string": "color_02",
+    "number": "color_24",
+    "function": "color_09",
+    "type": "color_31",
+    "operator": "color_30",
+    "constant": "color_23",
+    "comment": "color_19"
+  },
+  "findings": [
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_31",
+      "hue_distance": 78.25355242019486,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_31",
+      "hue_distance": 78.25355242019486,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "yellow",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 35.65489534391992,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_31",
+      "roles": [
+        "success",
+        "info"
+      ]
+    }
+  ]
+}

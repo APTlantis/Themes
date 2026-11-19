@@ -1,0 +1,59 @@
+:root {
+  --apt-background: #0E101A;
+  --apt-foreground: #FFFEFE;
+  --apt-panel: #181921;
+  --apt-elevated: #21232A;
+  --apt-muted: #8A8EA5;
+  --apt-primary: #B26CF6;
+  --apt-secondary: #8090AF;
+  --apt-selection: #3B1959;
+  --apt-selection-text: #FFFEFE;
+  --apt-border: #797D93;
+  --apt-warning: #EACBAF;
+  --apt-error: #A48670;
+  --apt-success: #EACBAF;
+  --apt-info: #8090AF;
+  --apt-keyword: #C48CF6;
+  --apt-string: #8090AF;
+  --apt-number: #878EAA;
+  --apt-function: #EACBAF;
+  --apt-type: #A48670;
+  --apt-operator: #A373E4;
+  --apt-constant: #D3ADF9;
+  --apt-comment: #8A8EA5;
+  --apt-invalid: #A48670;
+  --apt-diff-added: #EACBAF;
+  --apt-diff-deleted: #A48670;
+  --apt-diff-changed: #EACBAF;
+  --apt-tag: #C48CF6;
+  --apt-attribute: #A48670;
+  --apt-escape: #D3ADF9;
+  --apt-label: #EACBAF;
+}
+
+pre[class*='language-'], code[class*='language-'] {
+ color:var(--apt-foreground); background:var(--apt-panel);
+ font-family:Consolas, monospace; text-shadow:none; line-height:1.65;
+ white-space:pre; tab-size:4;
+}
+pre[class*='language-'] { padding:24px; overflow:auto; }
+pre[class*='language-'] ::selection, code[class*='language-']::selection {
+ background:var(--apt-selection); color:var(--apt-selection-text);
+}
+.token.bold, .token.important { font-weight:bold; }
+.token.italic { font-style:italic; }
+.token.comment, .token.prolog, .token.doctype, .token.cdata { color:var(--apt-comment); }
+.token.punctuation, .token.operator { color:var(--apt-operator); }
+.token.property, .token.tag, .token.boolean, .token.constant, .token.symbol { color:var(--apt-constant); }
+.token.number { color:var(--apt-number); }
+.token.selector, .token.attr-name, .token.builtin, .token.class-name { color:var(--apt-type); }
+.token.string, .token.char, .token.attr-value { color:var(--apt-string); }
+.token.keyword, .token.atrule { color:var(--apt-keyword); }
+.token.function { color:var(--apt-function); }
+.token.regex, .token.important { color:var(--apt-primary); }
+.token.inserted { color:var(--apt-diff-added); }
+.token.deleted { color:var(--apt-diff-deleted); }
+.token.parameter, .token.variable { color:var(--apt-foreground); }
+.token.namespace { color:var(--apt-type); }
+.token.annotation, .token.decorator { color:var(--apt-function); }
+.token.interpolation-punctuation { color:var(--apt-operator); }

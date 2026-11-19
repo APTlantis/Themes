@@ -1,0 +1,121 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Terraform",
+  "variant": "dark",
+  "source_sha256": "7a80fa8aa37c49eda557bf079ac992027bfff7d774e015117a2b9f8ac854ba6c",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "terraform",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-terraform-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-terraform-siyuan-files.json",
+    "typora": "typora/apt-terraform-typora-files.json",
+    "powerpoint": "powerpoint/apt-terraform-powerpoint-files.json",
+    "alacritty": "alacritty/apt-terraform-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-terraform-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-terraform-sublime-text-files.json",
+    "svg": "svg/apt-terraform-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-terraform-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-terraform-data-visualization-files.json",
+    "website": "website/apt-terraform-website-files.json",
+    "kmindz": "kmindz/apt-terraform-kmindz-files.json",
+    "markdown": "markdown/apt-terraform-markdown-files.json",
+    "codemirror5": "codemirror5/apt-terraform-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-terraform-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "warning",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_14",
+      "hue_distance": 129.7080032948012,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_14",
+      "hue_distance": 74.70800329480119,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_01",
+      "hue_distance": 119.05202261636998,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_14",
+      "hue_distance": 74.70800329480119,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_01",
+      "hue_distance": 119.05202261636998,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "yellow",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_14",
+      "hue_distance": 139.7080032948012,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "cyan",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_01",
+      "hue_distance": 59.05202261636998,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_01",
+      "roles": [
+        "success",
+        "info"
+      ]
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_14",
+      "roles": [
+        "warning",
+        "error"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

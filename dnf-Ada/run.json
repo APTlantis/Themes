@@ -1,0 +1,63 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Ada",
+  "variant": "dark",
+  "source_sha256": "67de89514225d4a7a95c451a8c7f5eae379fd9b2edd1288455913efd676b290a",
+  "theme_identity": {
+    "version": 2,
+    "prefix": "dnf",
+    "slug": "ada",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 2
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/dnf-ada-windows-terminal-files.json",
+    "siyuan": "siyuan/dnf-ada-siyuan-files.json",
+    "typora": "typora/dnf-ada-typora-files.json",
+    "powerpoint": "powerpoint/dnf-ada-powerpoint-files.json",
+    "alacritty": "alacritty/dnf-ada-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/dnf-ada-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/dnf-ada-sublime-text-files.json",
+    "svg": "svg/dnf-ada-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/dnf-ada-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/dnf-ada-data-visualization-files.json",
+    "website": "website/dnf-ada-website-files.json",
+    "kmindz": "kmindz/dnf-ada-kmindz-files.json",
+    "markdown": "markdown/dnf-ada-markdown-files.json",
+    "codemirror5": "codemirror5/dnf-ada-codemirror5-files.json",
+    "codemirror6": "codemirror6/dnf-ada-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_08",
+      "hue_distance": 64.2338802796279,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

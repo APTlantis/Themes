@@ -1,0 +1,74 @@
+.cm-s-apt-kubernetes {
+ --apt-background: #0F1530;
+ --apt-foreground: #FCFDFD;
+ --apt-panel: #1A2033;
+ --apt-elevated: #24293E;
+ --apt-muted: #7999BB;
+ --apt-primary: #529DEA;
+ --apt-secondary: #8596B8;
+ --apt-selection: #00203F;
+ --apt-selection-text: #FCFDFD;
+ --apt-border: #6786A7;
+ --apt-warning: #A4CDE8;
+ --apt-error: #8C97BB;
+ --apt-success: #A4CDE8;
+ --apt-info: #A4CDE8;
+ --apt-keyword: #59ABE4;
+ --apt-string: #8596B8;
+ --apt-number: #7E9AC4;
+ --apt-function: #A4CDE8;
+ --apt-type: #529DEA;
+ --apt-operator: #87B9DC;
+ --apt-constant: #7997C7;
+ --apt-comment: #7999BB;
+ --apt-cursor: #2A76C0;
+ --apt-active-line: #1A2033;
+ --apt-search-match: #00203F;
+ --apt-search-text: #FCFDFD;
+ --apt-matching-bracket: #529DEA;
+ --apt-invalid: #8C97BB;
+ --apt-link: #529DEA;
+ --apt-tag: #59ABE4;
+ --apt-attribute: #529DEA;
+ --apt-property: #FCFDFD;
+ --apt-variable: #FCFDFD;
+ --apt-meta: #7999BB;
+ --apt-heading: #529DEA;
+ --apt-emphasis: #FCFDFD;
+ --apt-strong: #FCFDFD;
+ --apt-inserted: #A4CDE8;
+ --apt-deleted: #8C97BB;
+}
+.cm-s-apt-kubernetes.CodeMirror{background:var(--apt-background);color:var(--apt-foreground)}
+.cm-s-apt-kubernetes .CodeMirror-gutters{background:var(--apt-panel);color:var(--apt-muted);border-color:var(--apt-border)}
+.cm-s-apt-kubernetes .CodeMirror-linenumber{color:var(--apt-muted)}.cm-s-apt-kubernetes .CodeMirror-cursor{border-left-color:var(--apt-cursor)}
+.cm-s-apt-kubernetes .CodeMirror-selected{background:var(--apt-selection)}.cm-s-apt-kubernetes .CodeMirror-line .CodeMirror-selectedtext{color:var(--apt-selection-text)}
+.cm-s-apt-kubernetes .CodeMirror-activeline-background{background:var(--apt-active-line)}.cm-s-apt-kubernetes .CodeMirror-activeline-gutter{background:var(--apt-active-line)}
+.cm-s-apt-kubernetes .CodeMirror-line .cm-searching{background:var(--apt-search-match);color:var(--apt-search-text)}
+.cm-s-apt-kubernetes .CodeMirror-matchingbracket{color:var(--apt-matching-bracket);outline:1px solid var(--apt-border)}
+.cm-s-apt-kubernetes .CodeMirror-dialog{background:var(--apt-elevated);color:var(--apt-foreground);border-color:var(--apt-border)}
+.cm-s-apt-kubernetes .CodeMirror-dialog input{background:var(--apt-panel);color:var(--apt-foreground);border:1px solid var(--apt-border)}
+.cm-s-apt-kubernetes .CodeMirror-hints{background:#24293E;color:#FCFDFD;border-color:#6786A7}
+.cm-s-apt-kubernetes .CodeMirror-hints .CodeMirror-hint{color:var(--apt-foreground)}
+.cm-s-apt-kubernetes .CodeMirror-hints .CodeMirror-hint-active{background:#00203F;color:#FCFDFD}
+.cm-s-apt-kubernetes ::selection{background:var(--apt-selection);color:var(--apt-selection-text)}
+.cm-s-apt-kubernetes .cm-keyword{color:var(--apt-keyword)}
+.cm-s-apt-kubernetes .cm-string{color:var(--apt-string)}
+.cm-s-apt-kubernetes .cm-number{color:var(--apt-number)}
+.cm-s-apt-kubernetes .cm-comment{color:var(--apt-comment)}
+.cm-s-apt-kubernetes .cm-def{color:var(--apt-function)}
+.cm-s-apt-kubernetes .cm-type{color:var(--apt-type)}
+.cm-s-apt-kubernetes .cm-operator{color:var(--apt-operator)}
+.cm-s-apt-kubernetes .cm-atom{color:var(--apt-constant)}
+.cm-s-apt-kubernetes .cm-tag{color:var(--apt-tag)}
+.cm-s-apt-kubernetes .cm-attribute{color:var(--apt-attribute)}
+.cm-s-apt-kubernetes .cm-property{color:var(--apt-property)}
+.cm-s-apt-kubernetes .cm-variable{color:var(--apt-variable)}
+.cm-s-apt-kubernetes .cm-meta{color:var(--apt-meta)}
+.cm-s-apt-kubernetes .cm-link{color:var(--apt-link)}
+.cm-s-apt-kubernetes .cm-header{color:var(--apt-heading)}
+.cm-s-apt-kubernetes .cm-em{color:var(--apt-emphasis)}
+.cm-s-apt-kubernetes .cm-strong{color:var(--apt-strong)}
+.cm-s-apt-kubernetes .cm-error{color:var(--apt-invalid)}
+.cm-s-apt-kubernetes .cm-positive{color:var(--apt-inserted)}
+.cm-s-apt-kubernetes .cm-negative{color:var(--apt-deleted)}

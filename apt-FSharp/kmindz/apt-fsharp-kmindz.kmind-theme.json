@@ -1,0 +1,336 @@
+{
+  "kind": "kmind.theme-package",
+  "schemaVersion": 1,
+  "id": "apt-fsharp-canonical32",
+  "name": "Aptlantis-Fsharp Â· Canonical 32",
+  "theme": {
+    "schemaVersion": 1,
+    "id": "apt-fsharp-canonical32",
+    "name": "Aptlantis-Fsharp Â· Canonical 32",
+    "description": "Aptlantis-Fsharp: image-derived dark mind-map theme from the canonical 32-color palette.",
+    "variants": {
+      "light": {
+        "tokens": {
+          "layout": {
+            "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+            "fontSize": 14,
+            "fontWeight": 450,
+            "lineHeight": 1.45,
+            "textAlign": "left",
+            "paddingX": 14,
+            "paddingY": 10,
+            "nodeMinWidth": 60,
+            "nodeMinHeight": 40
+          },
+          "paint": {
+            "bg": "#241115",
+            "panel": "#2A1C1F",
+            "text": "#FBFBF9",
+            "muted": "#CD864B",
+            "border": "#B67134",
+            "nodeFill": "#2A1C1F",
+            "nodeFillSelected": "#272E3B",
+            "nodeStroke": "#B67134",
+            "nodeStrokeSelected": "#8A99B8",
+            "edgeStroke": "#667591",
+            "relationStroke": "#A6E5E6",
+            "relationStrokeSelected": "#8A99B8",
+            "summaryStroke": "#B67134"
+          }
+        },
+        "edges": {
+          "strokeWidth": 4,
+          "cap": "round",
+          "join": "round",
+          "routeType": "orthogonal-rounded"
+        },
+        "relations": {
+          "strokeWidth": 2,
+          "cap": "round",
+          "join": "round"
+        },
+        "nodeShape": {
+          "type": "rounded-rect",
+          "radius": 16,
+          "strokeWidth": 0
+        },
+        "rainbow": {
+          "enabled": false,
+          "palette": [
+            "#8A99B8",
+            "#A6E5E6",
+            "#E9A044",
+            "#8A99B8",
+            "#5B96FF",
+            "#C18A72",
+            "#6FD0E2",
+            "#709DEB",
+            "#CD864B",
+            "#A6E5E6",
+            "#619CCE",
+            "#F7B853"
+          ]
+        },
+        "background": {
+          "color": "#241115"
+        },
+        "rules": {
+          "nodeRules": [
+            {
+              "id": "m3-root",
+              "priority": 10,
+              "when": {
+                "kind": "depth",
+                "depth": 0
+              },
+              "apply": {
+                "layout": {
+                  "textAlign": "center",
+                  "fontWeight": 700,
+                  "fontSize": 24,
+                  "paddingX": 18,
+                  "paddingY": 12
+                },
+                "paint": {
+                  "nodeFill": "#181F2E",
+                  "nodeFillSelected": "#2B3343",
+                  "nodeStroke": "#8A99B8",
+                  "text": "#FBFBF9"
+                }
+              }
+            },
+            {
+              "id": "m3-depth-1",
+              "priority": 10,
+              "when": {
+                "kind": "depth",
+                "depth": 1
+              },
+              "apply": {
+                "layout": {
+                  "fontWeight": 600,
+                  "fontSize": 18
+                },
+                "paint": {
+                  "nodeFill": "#241619",
+                  "nodeStroke": "#B67134",
+                  "text": "#FBFBF9"
+                },
+                "incomingEdge": {
+                  "strokeColor": "#667591",
+                  "routeType": "center-quadratic"
+                }
+              }
+            },
+            {
+              "id": "m3-depth-2",
+              "priority": 10,
+              "when": {
+                "kind": "depth",
+                "depth": 2
+              },
+              "apply": {
+                "paint": {
+                  "nodeFill": "#0D2324",
+                  "nodeStroke": "#B67134",
+                  "text": "#FBFBF9"
+                },
+                "incomingEdge": {
+                  "strokeColor": "#A6E5E6"
+                }
+              }
+            },
+            {
+              "id": "m3-depth-3plus",
+              "priority": 10,
+              "when": {
+                "kind": "depthRange",
+                "minDepth": 3
+              },
+              "apply": {
+                "incomingEdge": {
+                  "strokeWidth": 1.75,
+                  "strokeColor": "#B67134"
+                },
+                "paint": {
+                  "nodeFill": "#2A1C1F",
+                  "nodeStroke": "#B67134",
+                  "text": "#D18A4F"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "dark": {
+        "tokens": {
+          "layout": {
+            "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+            "fontSize": 14,
+            "fontWeight": 450,
+            "lineHeight": 1.45,
+            "textAlign": "left",
+            "paddingX": 14,
+            "paddingY": 10,
+            "nodeMinWidth": 60,
+            "nodeMinHeight": 40
+          },
+          "paint": {
+            "bg": "#241115",
+            "panel": "#2A1C1F",
+            "text": "#FBFBF9",
+            "muted": "#CD864B",
+            "border": "#B67134",
+            "nodeFill": "#2A1C1F",
+            "nodeFillSelected": "#272E3B",
+            "nodeStroke": "#B67134",
+            "nodeStrokeSelected": "#8A99B8",
+            "edgeStroke": "#667591",
+            "relationStroke": "#A6E5E6",
+            "relationStrokeSelected": "#8A99B8",
+            "summaryStroke": "#B67134"
+          }
+        },
+        "edges": {
+          "strokeWidth": 4,
+          "cap": "round",
+          "join": "round",
+          "routeType": "orthogonal-rounded"
+        },
+        "relations": {
+          "strokeWidth": 2,
+          "cap": "round",
+          "join": "round"
+        },
+        "nodeShape": {
+          "type": "rounded-rect",
+          "radius": 16,
+          "strokeWidth": 0
+        },
+        "rainbow": {
+          "enabled": false,
+          "palette": [
+            "#8A99B8",
+            "#A6E5E6",
+            "#E9A044",
+            "#8A99B8",
+            "#5B96FF",
+            "#C18A72",
+            "#6FD0E2",
+            "#709DEB",
+            "#CD864B",
+            "#A6E5E6",
+            "#619CCE",
+            "#F7B853"
+          ]
+        },
+        "background": {
+          "color": "#241115"
+        },
+        "rules": {
+          "nodeRules": [
+            {
+              "id": "m3-root",
+              "priority": 10,
+              "when": {
+                "kind": "depth",
+                "depth": 0
+              },
+              "apply": {
+                "layout": {
+                  "textAlign": "center",
+                  "fontWeight": 700,
+                  "fontSize": 24,
+                  "paddingX": 18,
+                  "paddingY": 12
+                },
+                "paint": {
+                  "nodeFill": "#181F2E",
+                  "nodeFillSelected": "#2B3343",
+                  "nodeStroke": "#8A99B8",
+                  "text": "#FBFBF9"
+                }
+              }
+            },
+            {
+              "id": "m3-depth-1",
+              "priority": 10,
+              "when": {
+                "kind": "depth",
+                "depth": 1
+              },
+              "apply": {
+                "layout": {
+                  "fontWeight": 600,
+                  "fontSize": 18
+                },
+                "paint": {
+                  "nodeFill": "#241619",
+                  "nodeStroke": "#B67134",
+                  "text": "#FBFBF9"
+                },
+                "incomingEdge": {
+                  "strokeColor": "#667591",
+                  "routeType": "center-quadratic"
+                }
+              }
+            },
+            {
+              "id": "m3-depth-2",
+              "priority": 10,
+              "when": {
+                "kind": "depth",
+                "depth": 2
+              },
+              "apply": {
+                "paint": {
+                  "nodeFill": "#0D2324",
+                  "nodeStroke": "#B67134",
+                  "text": "#FBFBF9"
+                },
+                "incomingEdge": {
+                  "strokeColor": "#A6E5E6"
+                }
+              }
+            },
+            {
+              "id": "m3-depth-3plus",
+              "priority": 10,
+              "when": {
+                "kind": "depthRange",
+                "minDepth": 3
+              },
+              "apply": {
+                "incomingEdge": {
+                  "strokeWidth": 1.75,
+                  "strokeColor": "#B67134"
+                },
+                "paint": {
+                  "nodeFill": "#2A1C1F",
+                  "nodeStroke": "#B67134",
+                  "text": "#D18A4F"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "updatedAt": 0
+  },
+  "updatedAt": 0,
+  "description": "Aptlantis-Fsharp: image-derived dark mind-map theme from the canonical 32-color palette.",
+  "preview": {
+    "thumbnail": {
+      "source": "theme-preview-svg-v1",
+      "dataUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22244%22%20height%3D%2296%22%20viewBox%3D%220%200%20244%2096%22%20role%3D%22img%22%3E%3Ctitle%3EDark%20hierarchy%20color%20preview%3C%2Ftitle%3E%3Crect%20width%3D%22244%22%20height%3D%2296%22%20fill%3D%22%23241115%22%20%2F%3E%3Crect%20x%3D%228%22%20y%3D%2234%22%20width%3D%2266%22%20height%3D%2228%22%20rx%3D%229%22%20fill%3D%22%23181F2E%22%20stroke%3D%22%238A99B8%22%20%2F%3E%3Cpath%20d%3D%22M20%2048h42%22%20stroke%3D%22%23FBFBF9%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M74%2048%20Q90%2048%2096%2027%22%20fill%3D%22none%22%20stroke%3D%22%23667591%22%20stroke-width%3D%223%22%20%2F%3E%3Crect%20x%3D%2296%22%20y%3D%2215%22%20width%3D%2262%22%20height%3D%2224%22%20rx%3D%229%22%20fill%3D%22%23241619%22%20stroke%3D%22%23B67134%22%20%2F%3E%3Cpath%20d%3D%22M108%2027h38%22%20stroke%3D%22%23FBFBF9%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cpath%20d%3D%22M74%2048%20Q90%2048%20176%2069%22%20fill%3D%22none%22%20stroke%3D%22%23667591%22%20stroke-width%3D%223%22%20%2F%3E%3Crect%20x%3D%22176%22%20y%3D%2257%22%20width%3D%2260%22%20height%3D%2224%22%20rx%3D%229%22%20fill%3D%22%230D2324%22%20stroke%3D%22%23B67134%22%20%2F%3E%3Cpath%20d%3D%22M188%2069h36%22%20stroke%3D%22%23FBFBF9%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20%2F%3E%3C%2Fsvg%3E",
+      "width": 244,
+      "height": 96,
+      "generatedAt": 0
+    }
+  },
+  "createdAt": 0,
+  "defaults": {
+    "appearance": "dark"
+  }
+}

@@ -1,0 +1,863 @@
+
+["theme"]
+"name" = "Aptlantis-Cloudflare"
+"variant" = "dark"
+"source_sha256" = "e942f5868a82b7a2ae62599eb59f66660b98e1ff24c9dfcc0b54147e647460e3"
+"final_colors" = 37
+
+["theme"."theme_identity"]
+"version" = 1
+"prefix" = "apt"
+"slug" = "cloudflare"
+"evidence" = [{ "source" = "source.filename", "version" = 1 }]
+
+["transformation"]
+"schema" = "aptlantis.target-palette.v1"
+"profile" = "data_visualization"
+"requested_count" = 48
+"actual_count" = 37
+"unique_hex_count" = 25
+"canonical_count" = 32
+"token_order" = ["background", "foreground", "panel", "elevated", "muted", "primary", "secondary", "selection", "selection_text", "border", "warning", "error", "success", "info", "keyword", "string", "number", "function", "type", "operator", "constant", "comment", "series_1", "series_2", "series_3", "series_4", "series_5", "series_6", "sequential_0", "sequential_1", "sequential_2", "sequential_3", "sequential_4", "sequential_5", "sequential_6", "sequential_7", "sequential_8"]
+"omitted_canonical" = ["color_01", "color_02", "color_04", "color_06", "color_07", "color_08", "color_09", "color_10", "color_11", "color_12", "color_14", "color_15", "color_16", "color_18", "color_19", "color_21", "color_24", "color_25", "color_27", "color_29", "color_30"]
+"aliases" = [["foreground", "selection_text"], ["muted", "comment"], ["primary", "constant", "series_1"], ["secondary", "string"], ["warning", "type", "series_6"], ["error", "function"], ["success", "info"], ["keyword", "series_3"], ["number", "series_5"], ["series_2", "series_4"]]
+
+["palette"]
+
+["palette"."canonical"]
+
+["palette"."canonical"."background"]
+"hex" = "#1A111B"
+"rgb" = [26, 17, 27]
+
+["palette"."canonical"."background"."oklch"]
+"l" = 0.19404364164676818
+"c" = 0.024106951376619137
+"h" = 323.09351794383724
+
+["palette"."canonical"."background"."origin"]
+"source" = "color_05"
+"purpose" = "app background"
+"requested_oklch" = [0.19404364164676818, 0.024106951376619137, 323.09351794383724]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."foreground"]
+"hex" = "#FCFAE7"
+"rgb" = [252, 250, 231]
+
+["palette"."canonical"."foreground"."oklch"]
+"l" = 0.9815819488915672
+"c" = 0.024977578508262828
+"h" = 101.95114222370839
+
+["palette"."canonical"."foreground"."origin"]
+"source" = "color_32"
+"purpose" = "body text across surfaces"
+"requested_oklch" = [0.9815819488915672, 0.024977578508262828, 101.95114222370839]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."primary"]
+"hex" = "#F97505"
+"rgb" = [249, 117, 5]
+
+["palette"."canonical"."primary"."oklch"]
+"l" = 0.7073240735610982
+"c" = 0.18716693113586713
+"h" = 49.5003603420754
+
+["palette"."canonical"."primary"."origin"]
+"source" = "color_22"
+"purpose" = "link and active accent"
+"requested_oklch" = [0.7073240735610982, 0.18716693113586713, 49.5003603420754]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."selection_text"]
+"hex" = "#FCFAE7"
+"rgb" = [252, 250, 231]
+
+["palette"."canonical"."selection_text"."oklch"]
+"l" = 0.9815819488915672
+"c" = 0.024977578508262828
+"h" = 101.95114222370839
+
+["palette"."canonical"."selection_text"."origin"]
+"source" = "color_32"
+"purpose" = "selection text"
+"requested_oklch" = [0.9815819488915672, 0.024977578508262828, 101.95114222370839]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."border"]
+"hex" = "#867B60"
+"rgb" = [134, 123, 96]
+
+["palette"."canonical"."border"."oklch"]
+"l" = 0.5855140968447498
+"c" = 0.04140047886939904
+"h" = 88.46925185298072
+
+["palette"."canonical"."border"."origin"]
+"source" = "color_17"
+"purpose" = "control boundary"
+"requested_oklch" = [0.5855140968447498, 0.04140047886939904, 88.46925185298072]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."warning"]
+"hex" = "#FDC727"
+"rgb" = [253, 199, 39]
+
+["palette"."canonical"."warning"."oklch"]
+"l" = 0.8543705366272311
+"c" = 0.1667454157306791
+"h" = 87.62881174946077
+
+["palette"."canonical"."warning"."origin"]
+"source" = "color_28"
+"purpose" = "status text"
+"requested_oklch" = [0.8543705366272311, 0.1667454157306791, 87.62881174946077]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."keyword"]
+"hex" = "#C99B4A"
+"rgb" = [201, 155, 74]
+
+["palette"."canonical"."keyword"."oklch"]
+"l" = 0.7168251086854386
+"c" = 0.11269636080117759
+"h" = 79.4081587616821
+
+["palette"."canonical"."keyword"."origin"]
+"source" = "color_23"
+"purpose" = "code text"
+"requested_oklch" = [0.7168251086854386, 0.11269636080117759, 79.4081587616821]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."number"]
+"hex" = "#FCF3C0"
+"rgb" = [252, 243, 192]
+
+["palette"."canonical"."number"."oklch"]
+"l" = 0.9587918516251095
+"c" = 0.06625113021243224
+"h" = 99.1544033004226
+
+["palette"."canonical"."number"."origin"]
+"source" = "color_31"
+"purpose" = "code text"
+"requested_oklch" = [0.9587918516251095, 0.06625113021243224, 99.1544033004226]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."type"]
+"hex" = "#FDC727"
+"rgb" = [253, 199, 39]
+
+["palette"."canonical"."type"."oklch"]
+"l" = 0.8543705366272311
+"c" = 0.1667454157306791
+"h" = 87.62881174946077
+
+["palette"."canonical"."type"."origin"]
+"source" = "color_28"
+"purpose" = "code text"
+"requested_oklch" = [0.8543705366272311, 0.1667454157306791, 87.62881174946077]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."operator"]
+"hex" = "#C8BFA0"
+"rgb" = [200, 191, 160]
+
+["palette"."canonical"."operator"."oklch"]
+"l" = 0.8039079825196792
+"c" = 0.0432405075273288
+"h" = 93.71648242759282
+
+["palette"."canonical"."operator"."origin"]
+"source" = "color_26"
+"purpose" = "code text"
+"requested_oklch" = [0.8039079825196792, 0.0432405075273288, 93.71648242759282]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."constant"]
+"hex" = "#F97505"
+"rgb" = [249, 117, 5]
+
+["palette"."canonical"."constant"."oklch"]
+"l" = 0.7073240735610982
+"c" = 0.18716693113586713
+"h" = 49.5003603420754
+
+["palette"."canonical"."constant"."origin"]
+"source" = "color_22"
+"purpose" = "code text"
+"requested_oklch" = [0.7073240735610982, 0.18716693113586713, 49.5003603420754]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."series_1"]
+"hex" = "#F97505"
+"rgb" = [249, 117, 5]
+
+["palette"."canonical"."series_1"."oklch"]
+"l" = 0.7073240735610982
+"c" = 0.18716693113586713
+"h" = 49.5003603420754
+
+["palette"."canonical"."series_1"."origin"]
+"source" = "color_22"
+"purpose" = "diagram/chart mark"
+"requested_oklch" = [0.7073240735610982, 0.18716693113586713, 49.5003603420754]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."series_3"]
+"hex" = "#C99B4A"
+"rgb" = [201, 155, 74]
+
+["palette"."canonical"."series_3"."oklch"]
+"l" = 0.7168251086854386
+"c" = 0.11269636080117759
+"h" = 79.4081587616821
+
+["palette"."canonical"."series_3"."origin"]
+"source" = "color_23"
+"purpose" = "diagram/chart mark"
+"requested_oklch" = [0.7168251086854386, 0.11269636080117759, 79.4081587616821]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."series_5"]
+"hex" = "#FCF3C0"
+"rgb" = [252, 243, 192]
+
+["palette"."canonical"."series_5"."oklch"]
+"l" = 0.9587918516251095
+"c" = 0.06625113021243224
+"h" = 99.1544033004226
+
+["palette"."canonical"."series_5"."origin"]
+"source" = "color_31"
+"purpose" = "diagram/chart mark"
+"requested_oklch" = [0.9587918516251095, 0.06625113021243224, 99.1544033004226]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."canonical"."series_6"]
+"hex" = "#FDC727"
+"rgb" = [253, 199, 39]
+
+["palette"."canonical"."series_6"."oklch"]
+"l" = 0.8543705366272311
+"c" = 0.1667454157306791
+"h" = 87.62881174946077
+
+["palette"."canonical"."series_6"."origin"]
+"source" = "color_28"
+"purpose" = "diagram/chart mark"
+"requested_oklch" = [0.8543705366272311, 0.1667454157306791, 87.62881174946077]
+"gamut_mapped" = false
+"derived" = false
+
+["palette"."derived"]
+
+["palette"."derived"."panel"]
+"hex" = "#221B23"
+"rgb" = [34, 27, 35]
+
+["palette"."derived"."panel"."oklch"]
+"l" = 0.23384431608558995
+"c" = 0.018342391815611026
+"h" = 322.08784236773664
+
+["palette"."derived"."panel"."origin"]
+"source" = "color_05"
+"purpose" = "panel background"
+"requested_oklch" = [0.2340436416467682, 0.016874865963633395, 323.09351794383724]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."elevated"]
+"hex" = "#2C252C"
+"rgb" = [44, 37, 44]
+
+["palette"."derived"."elevated"."oklch"]
+"l" = 0.2751260779948574
+"c" = 0.016214139784715642
+"h" = 326.0075088149712
+
+["palette"."derived"."elevated"."origin"]
+"source" = "color_05"
+"purpose" = "elevated background"
+"requested_oklch" = [0.2740436416467682, 0.016874865963633395, 323.09351794383724]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."muted"]
+"hex" = "#A09479"
+"rgb" = [160, 148, 121]
+
+["palette"."derived"."muted"."oklch"]
+"l" = 0.6697292801483513
+"c" = 0.04071021275155573
+"h" = 86.87494601817055
+
+["palette"."derived"."muted"."origin"]
+"source" = "color_17"
+"purpose" = "secondary text"
+"requested_oklch" = [0.6701260779948575, 0.04140047886939904, 88.46925185298072]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."secondary"]
+"hex" = "#AD8883"
+"rgb" = [173, 136, 131]
+
+["palette"."derived"."secondary"."oklch"]
+"l" = 0.6602951948882756
+"c" = 0.046150391779429235
+"h" = 27.25995122715482
+
+["palette"."derived"."secondary"."origin"]
+"source" = "color_03"
+"purpose" = "secondary accent"
+"requested_oklch" = [0.6601260779948575, 0.04555068297024517, 26.5698299597319]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."selection"]
+"hex" = "#4C1F00"
+"rgb" = [76, 31, 0]
+
+["palette"."derived"."selection"."oklch"]
+"l" = 0.30027378667450744
+"c" = 0.07942138932898682
+"h" = 49.96608030349629
+
+["palette"."derived"."selection"."origin"]
+"source" = "color_22"
+"purpose" = "selection background"
+"requested_oklch" = [0.3, 0.10294181212472693, 49.5003603420754]
+"gamut_mapped" = true
+"derived" = true
+
+["palette"."derived"."error"]
+"hex" = "#E56C4F"
+"rgb" = [229, 108, 79]
+
+["palette"."derived"."error"."oklch"]
+"l" = 0.670834462434648
+"c" = 0.15715685430543885
+"h" = 34.72314155683071
+
+["palette"."derived"."error"."origin"]
+"source" = "color_13"
+"purpose" = "status text"
+"requested_oklch" = [0.6701260779948575, 0.15757577630124536, 34.62053069778916]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."success"]
+"hex" = "#979474"
+"rgb" = [151, 148, 116]
+
+["palette"."derived"."success"."oklch"]
+"l" = 0.660523496579116
+"c" = 0.04535577415914816
+"h" = 103.10355959563407
+
+["palette"."derived"."success"."origin"]
+"source" = "color_20"
+"purpose" = "status text"
+"requested_oklch" = [0.6601260779948575, 0.04544432694188582, 103.1144294151947]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."info"]
+"hex" = "#979474"
+"rgb" = [151, 148, 116]
+
+["palette"."derived"."info"."oklch"]
+"l" = 0.660523496579116
+"c" = 0.04535577415914816
+"h" = 103.10355959563407
+
+["palette"."derived"."info"."origin"]
+"source" = "color_20"
+"purpose" = "status text"
+"requested_oklch" = [0.6601260779948575, 0.04544432694188582, 103.1144294151947]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."string"]
+"hex" = "#AD8883"
+"rgb" = [173, 136, 131]
+
+["palette"."derived"."string"."oklch"]
+"l" = 0.6602951948882756
+"c" = 0.046150391779429235
+"h" = 27.25995122715482
+
+["palette"."derived"."string"."origin"]
+"source" = "color_03"
+"purpose" = "code text"
+"requested_oklch" = [0.6601260779948575, 0.04555068297024517, 26.5698299597319]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."function"]
+"hex" = "#E56C4F"
+"rgb" = [229, 108, 79]
+
+["palette"."derived"."function"."oklch"]
+"l" = 0.670834462434648
+"c" = 0.15715685430543885
+"h" = 34.72314155683071
+
+["palette"."derived"."function"."origin"]
+"source" = "color_13"
+"purpose" = "code text"
+"requested_oklch" = [0.6701260779948575, 0.15757577630124536, 34.62053069778916]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."comment"]
+"hex" = "#A09479"
+"rgb" = [160, 148, 121]
+
+["palette"."derived"."comment"."oklch"]
+"l" = 0.6697292801483513
+"c" = 0.04071021275155573
+"h" = 86.87494601817055
+
+["palette"."derived"."comment"."origin"]
+"source" = "color_17"
+"purpose" = "code text"
+"requested_oklch" = [0.6701260779948575, 0.04140047886939904, 88.46925185298072]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."series_2"]
+"hex" = "#84615D"
+"rgb" = [132, 97, 93]
+
+["palette"."derived"."series_2"."oklch"]
+"l" = 0.5274304804241772
+"c" = 0.04634211630164368
+"h" = 26.148551437477412
+
+["palette"."derived"."series_2"."origin"]
+"source" = "color_03"
+"purpose" = "diagram/chart mark"
+"requested_oklch" = [0.5278793388252699, 0.04555068297024517, 26.5698299597319]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."series_4"]
+"hex" = "#84615D"
+"rgb" = [132, 97, 93]
+
+["palette"."derived"."series_4"."oklch"]
+"l" = 0.5274304804241772
+"c" = 0.04634211630164368
+"h" = 26.148551437477412
+
+["palette"."derived"."series_4"."origin"]
+"source" = "color_03"
+"purpose" = "diagram/chart mark"
+"requested_oklch" = [0.5278793388252699, 0.04555068297024517, 26.5698299597319]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."sequential_0"]
+"hex" = "#5F2800"
+"rgb" = [95, 40, 0]
+
+["palette"."derived"."sequential_0"."oklch"]
+"l" = 0.3491191422173873
+"c" = 0.09298220149070399
+"h" = 49.48741425929539
+
+["palette"."derived"."sequential_0"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.35, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = true
+"derived" = true
+
+["palette"."derived"."sequential_1"]
+"hex" = "#793500"
+"rgb" = [121, 53, 0]
+
+["palette"."derived"."sequential_1"."oklch"]
+"l" = 0.4144616046212104
+"c" = 0.11024229385021134
+"h" = 49.576322260215605
+
+["palette"."derived"."sequential_1"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.415, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = true
+"derived" = true
+
+["palette"."derived"."sequential_2"]
+"hex" = "#944200"
+"rgb" = [148, 66, 0]
+
+["palette"."derived"."sequential_2"."oklch"]
+"l" = 0.4788963970612893
+"c" = 0.12785822265286165
+"h" = 49.32040235846984
+
+["palette"."derived"."sequential_2"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.48, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = true
+"derived" = true
+
+["palette"."derived"."sequential_3"]
+"hex" = "#AB551B"
+"rgb" = [171, 85, 27]
+
+["palette"."derived"."sequential_3"."oklch"]
+"l" = 0.54585561177884
+"c" = 0.13116758361786884
+"h" = 49.69419092839259
+
+["palette"."derived"."sequential_3"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.5449999999999999, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."sequential_4"]
+"hex" = "#C06832"
+"rgb" = [192, 104, 50]
+
+["palette"."derived"."sequential_4"."oklch"]
+"l" = 0.6091189782214367
+"c" = 0.13101511357212728
+"h" = 49.56695937219399
+
+["palette"."derived"."sequential_4"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.61, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."sequential_5"]
+"hex" = "#D67C47"
+"rgb" = [214, 124, 71]
+
+["palette"."derived"."sequential_5"."oklch"]
+"l" = 0.6745346245092517
+"c" = 0.13095946905562336
+"h" = 49.59071961037272
+
+["palette"."derived"."sequential_5"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.675, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."sequential_6"]
+"hex" = "#EC905C"
+"rgb" = [236, 144, 92]
+
+["palette"."derived"."sequential_6"."oklch"]
+"l" = 0.7390409017005382
+"c" = 0.13052596020085197
+"h" = 49.23647989735244
+
+["palette"."derived"."sequential_6"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.74, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = false
+"derived" = true
+
+["palette"."derived"."sequential_7"]
+"hex" = "#FFA776"
+"rgb" = [255, 167, 118]
+
+["palette"."derived"."sequential_7"."oklch"]
+"l" = 0.8050750832237893
+"c" = 0.12248528068330164
+"h" = 49.46213155664301
+
+["palette"."derived"."sequential_7"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.8049999999999999, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = true
+"derived" = true
+
+["palette"."derived"."sequential_8"]
+"hex" = "#FFC6A7"
+"rgb" = [255, 198, 167]
+
+["palette"."derived"."sequential_8"."oklch"]
+"l" = 0.8698486180339121
+"c" = 0.0775391457890852
+"h" = 49.860051347787596
+
+["palette"."derived"."sequential_8"."origin"]
+"source" = "color_22"
+"purpose" = "ordered single-hue scale stop"
+"requested_oklch" = [0.87, 0.131016851795107, 49.5003603420754]
+"gamut_mapped" = true
+"derived" = true
+
+["roles"]
+
+["roles"."tokens"]
+"background" = "background"
+"foreground" = "foreground"
+"panel" = "panel"
+"elevated" = "elevated"
+"muted" = "muted"
+"primary" = "primary"
+"secondary" = "secondary"
+"selection" = "selection"
+"selection_text" = "selection_text"
+"border" = "border"
+"warning" = "warning"
+"error" = "error"
+"success" = "success"
+"info" = "info"
+"keyword" = "keyword"
+"string" = "string"
+"number" = "number"
+"function" = "function"
+"type" = "type"
+"operator" = "operator"
+"constant" = "constant"
+"comment" = "comment"
+"series_1" = "series_1"
+"series_2" = "series_2"
+"series_3" = "series_3"
+"series_4" = "series_4"
+"series_5" = "series_5"
+"series_6" = "series_6"
+"sequential_0" = "sequential_0"
+"sequential_1" = "sequential_1"
+"sequential_2" = "sequential_2"
+"sequential_3" = "sequential_3"
+"sequential_4" = "sequential_4"
+"sequential_5" = "sequential_5"
+"sequential_6" = "sequential_6"
+"sequential_7" = "sequential_7"
+"sequential_8" = "sequential_8"
+
+["source_palette"]
+
+["source_palette"."canonical"]
+
+["source_palette"."canonical"."color_01"]
+"hex" = "#000000"
+"rgb" = [0, 0, 0]
+"oklch" = [0.0, 0.0, 0.0]
+"weight" = 14873.0
+
+["source_palette"."canonical"."color_02"]
+"hex" = "#040410"
+"rgb" = [4, 4, 16]
+"oklch" = [0.1166073506100191, 0.030522040108809424, 280.57257357093414]
+"weight" = 290.0
+
+["source_palette"."canonical"."color_03"]
+"hex" = "#150101"
+"rgb" = [21, 1, 1]
+"oklch" = [0.1278793388252699, 0.04555068297024517, 26.5698299597319]
+"weight" = 1034.0
+
+["source_palette"."canonical"."color_04"]
+"hex" = "#240604"
+"rgb" = [36, 6, 4]
+"oklch" = [0.17873487830188028, 0.05280401301733464, 28.997074755787057]
+"weight" = 659.0
+
+["source_palette"."canonical"."color_05"]
+"hex" = "#1A111B"
+"rgb" = [26, 17, 27]
+"oklch" = [0.19404364164676818, 0.024106951376619137, 323.09351794383724]
+"weight" = 304.0
+
+["source_palette"."canonical"."color_06"]
+"hex" = "#3E0601"
+"rgb" = [62, 6, 1]
+"oklch" = [0.23625966272446808, 0.08651522682222892, 31.979600189926572]
+"weight" = 446.0
+
+["source_palette"."canonical"."color_07"]
+"hex" = "#2E2316"
+"rgb" = [46, 35, 22]
+"oklch" = [0.26517735164824324, 0.027984297591681424, 70.81885885058843]
+"weight" = 39.0
+
+["source_palette"."canonical"."color_08"]
+"hex" = "#4C0D02"
+"rgb" = [76, 13, 2]
+"oklch" = [0.27443733723369246, 0.09560088376096837, 33.506269930328145]
+"weight" = 465.0
+
+["source_palette"."canonical"."color_09"]
+"hex" = "#5E0F02"
+"rgb" = [94, 15, 2]
+"oklch" = [0.3141403805240975, 0.11358150142212246, 32.6472308900692]
+"weight" = 339.0
+
+["source_palette"."canonical"."color_10"]
+"hex" = "#6C1F04"
+"rgb" = [108, 31, 4]
+"oklch" = [0.3595267868980997, 0.11456386242325514, 37.446705370482945]
+"weight" = 395.0
+
+["source_palette"."canonical"."color_11"]
+"hex" = "#4E4530"
+"rgb" = [78, 69, 48]
+"oklch" = [0.39352615067325203, 0.03524354352018571, 87.43254479473674]
+"weight" = 21.0
+
+["source_palette"."canonical"."color_12"]
+"hex" = "#7E2702"
+"rgb" = [126, 39, 2]
+"oklch" = [0.40283919184942485, 0.1273030308029292, 38.99830671261103]
+"weight" = 321.0
+
+["source_palette"."canonical"."color_13"]
+"hex" = "#992402"
+"rgb" = [153, 36, 2]
+"oklch" = [0.4495281195592882, 0.15757577630124536, 34.62053069778916]
+"weight" = 242.0
+
+["source_palette"."canonical"."color_14"]
+"hex" = "#974F1A"
+"rgb" = [151, 79, 26]
+"oklch" = [0.5063830562155374, 0.1152774977204504, 52.305511142031705]
+"weight" = 73.0
+
+["source_palette"."canonical"."color_15"]
+"hex" = "#AF3603"
+"rgb" = [175, 54, 3]
+"oklch" = [0.5079760760662694, 0.1649260104079111, 37.901741155197385]
+"weight" = 173.0
+
+["source_palette"."canonical"."color_16"]
+"hex" = "#CB4905"
+"rgb" = [203, 73, 5]
+"oklch" = [0.5777194614454295, 0.17685383457860812, 40.657160911211456]
+"weight" = 263.0
+
+["source_palette"."canonical"."color_17"]
+"hex" = "#867B60"
+"rgb" = [134, 123, 96]
+"oklch" = [0.5855140968447498, 0.04140047886939904, 88.46925185298072]
+"weight" = 14.0
+
+["source_palette"."canonical"."color_18"]
+"hex" = "#AB7934"
+"rgb" = [171, 121, 52]
+"oklch" = [0.613619329744473, 0.10533928371147343, 72.12183699544676]
+"weight" = 52.0
+
+["source_palette"."canonical"."color_19"]
+"hex" = "#DA5803"
+"rgb" = [218, 88, 3]
+"oklch" = [0.620765280030519, 0.17961847237416917, 43.985811151583825]
+"weight" = 311.0
+
+["source_palette"."canonical"."color_20"]
+"hex" = "#959272"
+"rgb" = [149, 146, 114]
+"oklch" = [0.6539343774859401, 0.04544432694188582, 103.1144294151947]
+"weight" = 17.0
+
+["source_palette"."canonical"."color_21"]
+"hex" = "#EC6A07"
+"rgb" = [236, 106, 7]
+"oklch" = [0.6727788968487236, 0.18272521497661376, 47.511754489554654]
+"weight" = 369.0
+
+["source_palette"."canonical"."color_22"]
+"hex" = "#F97505"
+"rgb" = [249, 117, 5]
+"oklch" = [0.7073240735610982, 0.18716693113586713, 49.5003603420754]
+"weight" = 408.0
+
+["source_palette"."canonical"."color_23"]
+"hex" = "#C99B4A"
+"rgb" = [201, 155, 74]
+"oklch" = [0.7168251086854386, 0.11269636080117759, 79.4081587616821]
+"weight" = 46.0
+
+["source_palette"."canonical"."color_24"]
+"hex" = "#B1AA8B"
+"rgb" = [177, 170, 139]
+"oklch" = [0.7356495548833761, 0.04358578436189404, 96.73797604480202]
+"weight" = 25.0
+
+["source_palette"."canonical"."color_25"]
+"hex" = "#FB930F"
+"rgb" = [251, 147, 15]
+"oklch" = [0.7570936210185677, 0.17127038598135846, 62.13131171382508]
+"weight" = 391.0
+
+["source_palette"."canonical"."color_26"]
+"hex" = "#C8BFA0"
+"rgb" = [200, 191, 160]
+"oklch" = [0.8039079825196792, 0.0432405075273288, 93.71648242759282]
+"weight" = 101.0
+
+["source_palette"."canonical"."color_27"]
+"hex" = "#FCB01E"
+"rgb" = [252, 176, 30]
+"oklch" = [0.8096612943781512, 0.16399250710967467, 76.30788234252124]
+"weight" = 385.0
+
+["source_palette"."canonical"."color_28"]
+"hex" = "#FDC727"
+"rgb" = [253, 199, 39]
+"oklch" = [0.8543705366272311, 0.1667454157306791, 87.62881174946077]
+"weight" = 274.0
+
+["source_palette"."canonical"."color_29"]
+"hex" = "#E6DAB4"
+"rgb" = [230, 218, 180]
+"oklch" = [0.888391498823018, 0.0518104167356551, 92.57767649368267]
+"weight" = 110.0
+
+["source_palette"."canonical"."color_30"]
+"hex" = "#FEEC73"
+"rgb" = [254, 236, 115]
+"oklch" = [0.934163616346663, 0.14253868614203621, 100.94999862845704]
+"weight" = 92.0
+
+["source_palette"."canonical"."color_31"]
+"hex" = "#FCF3C0"
+"rgb" = [252, 243, 192]
+"oklch" = [0.9587918516251095, 0.06625113021243224, 99.1544033004226]
+"weight" = 173.0
+
+["source_palette"."canonical"."color_32"]
+"hex" = "#FCFAE7"
+"rgb" = [252, 250, 231]
+"oklch" = [0.9815819488915672, 0.024977578508262828, 101.95114222370839]
+"weight" = 135.0
+
+["validation"]
+"checks" = [{ "foreground" = "foreground", "background" = "background", "ratio" = 17.516210521565768, "required" = 4.5, "pass" = true }, { "foreground" = "muted", "background" = "background", "ratio" = 6.14671587997423, "required" = 4.5, "pass" = true }, { "foreground" = "primary", "background" = "background", "ratio" = 6.6453855454985025, "required" = 4.5, "pass" = true }, { "foreground" = "secondary", "background" = "background", "ratio" = 5.8129709033845876, "required" = 4.5, "pass" = true }, { "foreground" = "selection_text", "background" = "selection", "ratio" = 13.28192141200016, "required" = 4.5, "pass" = true }, { "foreground" = "border", "background" = "background", "ratio" = 4.400089884624601, "required" = 3, "pass" = true }, { "foreground" = "warning", "background" = "background", "ratio" = 11.733691779580715, "required" = 4.5, "pass" = true }, { "foreground" = "error", "background" = "background", "ratio" = 5.781081913556972, "required" = 4.5, "pass" = true }, { "foreground" = "success", "background" = "background", "ratio" = 5.96881969787446, "required" = 4.5, "pass" = true }, { "foreground" = "info", "background" = "background", "ratio" = 5.96881969787446, "required" = 4.5, "pass" = true }, { "foreground" = "keyword", "background" = "background", "ratio" = 7.255843033356251, "required" = 4.5, "pass" = true }, { "foreground" = "string", "background" = "background", "ratio" = 5.8129709033845876, "required" = 4.5, "pass" = true }, { "foreground" = "number", "background" = "background", "ratio" = 16.42256823935738, "required" = 4.5, "pass" = true }, { "foreground" = "function", "background" = "background", "ratio" = 5.781081913556972, "required" = 4.5, "pass" = true }, { "foreground" = "type", "background" = "background", "ratio" = 11.733691779580715, "required" = 4.5, "pass" = true }, { "foreground" = "operator", "background" = "background", "ratio" = 10.014530962155158, "required" = 4.5, "pass" = true }, { "foreground" = "constant", "background" = "background", "ratio" = 6.6453855454985025, "required" = 4.5, "pass" = true }, { "foreground" = "comment", "background" = "background", "ratio" = 6.14671587997423, "required" = 4.5, "pass" = true }, { "foreground" = "series_1", "background" = "panel", "ratio" = 6.064775212258133, "required" = 3, "pass" = true }, { "foreground" = "series_2", "background" = "panel", "ratio" = 3.0816199919900327, "required" = 3, "pass" = true }, { "foreground" = "series_3", "background" = "panel", "ratio" = 6.621896753987931, "required" = 3, "pass" = true }, { "foreground" = "series_4", "background" = "panel", "ratio" = 3.0816199919900327, "required" = 3, "pass" = true }, { "foreground" = "series_5", "background" = "panel", "ratio" = 14.987721043083722, "required" = 3, "pass" = true }, { "foreground" = "series_6", "background" = "panel", "ratio" = 10.708513835029855, "required" = 3, "pass" = true }, { "foreground" = "foreground", "background" = "panel", "ratio" = 15.985811305688237, "required" = 4.5, "pass" = true }, { "foreground" = "muted", "background" = "panel", "ratio" = 5.609674540390373, "required" = 4.5, "pass" = true }, { "foreground" = "primary", "background" = "panel", "ratio" = 6.064775212258133, "required" = 4.5, "pass" = true }, { "foreground" = "keyword", "background" = "panel", "ratio" = 6.621896753987931, "required" = 4.5, "pass" = true }, { "foreground" = "string", "background" = "panel", "ratio" = 5.305089012977653, "required" = 4.5, "pass" = true }, { "foreground" = "number", "background" = "panel", "ratio" = 14.987721043083722, "required" = 4.5, "pass" = true }, { "foreground" = "function", "background" = "panel", "ratio" = 5.275986178578303, "required" = 4.5, "pass" = true }, { "foreground" = "type", "background" = "panel", "ratio" = 10.708513835029855, "required" = 4.5, "pass" = true }, { "foreground" = "operator", "background" = "panel", "ratio" = 9.139556873838853, "required" = 4.5, "pass" = true }, { "foreground" = "constant", "background" = "panel", "ratio" = 6.064775212258133, "required" = 4.5, "pass" = true }, { "foreground" = "comment", "background" = "panel", "ratio" = 5.609674540390373, "required" = 4.5, "pass" = true }, { "foreground" = "foreground", "background" = "elevated", "ratio" = 14.180339061904183, "required" = 4.5, "pass" = true }, { "foreground" = "muted", "background" = "elevated", "ratio" = 4.976105715783205, "required" = 4.5, "pass" = true }, { "foreground" = "primary", "background" = "elevated", "ratio" = 5.379806329469848, "required" = 4.5, "pass" = true }, { "foreground" = "keyword", "background" = "elevated", "ratio" = 5.8740053544269495, "required" = 4.5, "pass" = true }, { "foreground" = "string", "background" = "elevated", "ratio" = 4.705920739276919, "required" = 4.5, "pass" = true }, { "foreground" = "number", "background" = "elevated", "ratio" = 13.294975281019264, "required" = 4.5, "pass" = true }, { "foreground" = "function", "background" = "elevated", "ratio" = 4.680104842194587, "required" = 4.5, "pass" = true }, { "foreground" = "type", "background" = "elevated", "ratio" = 9.499071027804654, "required" = 4.5, "pass" = true }, { "foreground" = "operator", "background" = "elevated", "ratio" = 8.107315472970436, "required" = 4.5, "pass" = true }, { "foreground" = "constant", "background" = "elevated", "ratio" = 5.379806329469848, "required" = 4.5, "pass" = true }, { "foreground" = "comment", "background" = "elevated", "ratio" = 4.976105715783205, "required" = 4.5, "pass" = true }]
+"contrast_failures" = 0
+"native_visual_acceptance" = "pending"

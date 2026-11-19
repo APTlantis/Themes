@@ -1,0 +1,78 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Qbasic-v1",
+  "variant": "dark",
+  "source_sha256": "f31c9c21ad192ae39bcfa734c077f860aebf6e935eea1505a883635f57e46c1e",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "qbasic-v1",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-qbasic-v1-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-qbasic-v1-siyuan-files.json",
+    "typora": "typora/apt-qbasic-v1-typora-files.json",
+    "powerpoint": "powerpoint/apt-qbasic-v1-powerpoint-files.json",
+    "alacritty": "alacritty/apt-qbasic-v1-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-qbasic-v1-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-qbasic-v1-sublime-text-files.json",
+    "svg": "svg/apt-qbasic-v1-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-qbasic-v1-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-qbasic-v1-data-visualization-files.json",
+    "website": "website/apt-qbasic-v1-website-files.json",
+    "kmindz": "kmindz/apt-qbasic-v1-kmindz-files.json",
+    "markdown": "markdown/apt-qbasic-v1-markdown-files.json",
+    "codemirror5": "codemirror5/apt-qbasic-v1-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-qbasic-v1-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 65.34357965477824,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 65.34357965477824,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_29",
+      "roles": [
+        "warning",
+        "success"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

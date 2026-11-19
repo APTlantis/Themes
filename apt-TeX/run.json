@@ -1,0 +1,91 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Tex",
+  "variant": "dark",
+  "source_sha256": "e5b524bac88baa4c6c8ffeb66b5aa6164b17d46a1af207faf43ea748192b7f90",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "tex",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-tex-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-tex-siyuan-files.json",
+    "typora": "typora/apt-tex-typora-files.json",
+    "powerpoint": "powerpoint/apt-tex-powerpoint-files.json",
+    "alacritty": "alacritty/apt-tex-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-tex-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-tex-sublime-text-files.json",
+    "svg": "svg/apt-tex-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-tex-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-tex-data-visualization-files.json",
+    "website": "website/apt-tex-website-files.json",
+    "kmindz": "kmindz/apt-tex-kmindz-files.json",
+    "markdown": "markdown/apt-tex-markdown-files.json",
+    "codemirror5": "codemirror5/apt-tex-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-tex-codemirror6-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "error",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_15",
+      "hue_distance": 44.56967667616854,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 43.468128890108886,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "red",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_15",
+      "hue_distance": 44.56967667616854,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_30",
+      "hue_distance": 43.468128890108886,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_02",
+      "hue_distance": 55.50080249709259,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}
