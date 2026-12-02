@@ -1,0 +1,55 @@
+---
+config:
+  theme: base
+  fontFamily: "system-ui, sans-serif"
+  themeVariables:
+    background: "#011B22"
+    primaryColor: "#122428"
+    primaryTextColor: "#FEFEFE"
+    primaryBorderColor: "#1DF9A2"
+    secondaryColor: "#1C2D32"
+    secondaryTextColor: "#FEFEFE"
+    secondaryBorderColor: "#7998BC"
+    tertiaryColor: "#011B22"
+    tertiaryTextColor: "#FEFEFE"
+    tertiaryBorderColor: "#089085"
+    textColor: "#FEFEFE"
+    lineColor: "#3BACA1"
+    mainBkg: "#122428"
+    nodeBorder: "#1DF9A2"
+    nodeTextColor: "#FEFEFE"
+    clusterBkg: "#011B22"
+    clusterBorder: "#089085"
+    titleColor: "#FEFEFE"
+    edgeLabelBackground: "#011B22"
+    actorBkg: "#122428"
+    actorBorder: "#1DF9A2"
+    actorTextColor: "#FEFEFE"
+    actorLineColor: "#3BACA1"
+    signalColor: "#3BACA1"
+    signalTextColor: "#FEFEFE"
+    labelBoxBkgColor: "#122428"
+    labelBoxBorderColor: "#089085"
+    labelTextColor: "#FEFEFE"
+    loopTextColor: "#FEFEFE"
+    noteBkgColor: "#1C2D32"
+    noteBorderColor: "#7998BC"
+    noteTextColor: "#FEFEFE"
+    activationBkgColor: "#1C2D32"
+    activationBorderColor: "#7998BC"
+    sequenceNumberColor: "#011B22"
+    labelColor: "#FEFEFE"
+    altBackground: "#1C2D32"
+    classText: "#FEFEFE"
+    errorBkgColor: "#122428"
+    errorTextColor: "#FEFEFE"
+    darkMode: true
+    fontFamily: "system-ui, sans-serif"
+    fontSize: "16px"
+---
+sequenceDiagram
+    participant User
+    participant Pipeline
+    User->>Pipeline: Import palette
+    Note over Pipeline: Preserve canonical colors
+    Pipeline-->>User: Theme files

@@ -1,0 +1,24 @@
+{
+  "canonical": {
+    "weighted_mean_oklab_distance": 0.01901926695784079,
+    "max_sample_oklab_distance": 0.09917931185876785,
+    "minimum_palette_spacing": 0.030803563300850528,
+    "coverage": "normalized visible pixel sample",
+    "limitation": "Coverage and spacing do not establish aesthetic quality"
+  },
+  "selection_policy": {
+    "near_black_definition": "All 8-bit sRGB channels <= 12",
+    "near_black_candidates": 15,
+    "near_black_canonical": 1,
+    "coalesced_candidates": 14,
+    "policy": "One observed near-black anchor when at least 32 representatives remain; preserve sparse inputs"
+  },
+  "background_selection": {
+    "source": "color_04",
+    "hex": "#01151E",
+    "reason": "Image-derived dark chromatic surface",
+    "mode": "identity",
+    "target_oklch_lightness": 0.2,
+    "darkest_hex": "#000000"
+  }
+}

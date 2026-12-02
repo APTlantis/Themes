@@ -1,0 +1,277 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mermaid source review</title><style>body{font:16px/1.5 system-ui;max-width:1000px;margin:auto;padding:24px;background:#101820;color:#e8edf3}a{color:#a4ccdf}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>Aptlantis-Neonink-v1 / Mermaid source review</h1><p>Reference contract: Mermaid base theme, Classic appearance, JSON initialize/CLI config; frontmatter requires Mermaid 10.5+. Init directives are a legacy compatibility format. Generation writes source only and performs no Mermaid rendering. Flowchart, sequence, class, state and ER examples exercise a bounded subset; other properties and diagram families can use renderer-derived colors. GitHub/GitLab/Obsidian use host-managed versions and may filter configuration. Notion and Confluence/plugin support is partial and requires testing in the host. No CSS injection, downloaded fonts, Neo or hand-drawn appearance is requested. Native application import/rendering and visual acceptance remain pending.</p><p><a download href="apt-neonink-v1-mermaid.json">Download Mermaid JSON config</a></p><section><h2>flowchart</h2><a download href="apt-neonink-v1-mermaid-flowchart.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#021323&quot;
+    primaryColor: &quot;#0F1C28&quot;
+    primaryTextColor: &quot;#FCFDFC&quot;
+    primaryBorderColor: &quot;#FB31D2&quot;
+    secondaryColor: &quot;#192632&quot;
+    secondaryTextColor: &quot;#FCFDFC&quot;
+    secondaryBorderColor: &quot;#7D94AA&quot;
+    tertiaryColor: &quot;#021323&quot;
+    tertiaryTextColor: &quot;#FCFDFC&quot;
+    tertiaryBorderColor: &quot;#BC2FF0&quot;
+    textColor: &quot;#FCFDFC&quot;
+    lineColor: &quot;#CE56FF&quot;
+    mainBkg: &quot;#0F1C28&quot;
+    nodeBorder: &quot;#FB31D2&quot;
+    nodeTextColor: &quot;#FCFDFC&quot;
+    clusterBkg: &quot;#021323&quot;
+    clusterBorder: &quot;#BC2FF0&quot;
+    titleColor: &quot;#FCFDFC&quot;
+    edgeLabelBackground: &quot;#021323&quot;
+    actorBkg: &quot;#0F1C28&quot;
+    actorBorder: &quot;#FB31D2&quot;
+    actorTextColor: &quot;#FCFDFC&quot;
+    actorLineColor: &quot;#CE56FF&quot;
+    signalColor: &quot;#CE56FF&quot;
+    signalTextColor: &quot;#FCFDFC&quot;
+    labelBoxBkgColor: &quot;#0F1C28&quot;
+    labelBoxBorderColor: &quot;#BC2FF0&quot;
+    labelTextColor: &quot;#FCFDFC&quot;
+    loopTextColor: &quot;#FCFDFC&quot;
+    noteBkgColor: &quot;#192632&quot;
+    noteBorderColor: &quot;#7D94AA&quot;
+    noteTextColor: &quot;#FCFDFC&quot;
+    activationBkgColor: &quot;#192632&quot;
+    activationBorderColor: &quot;#7D94AA&quot;
+    sequenceNumberColor: &quot;#021323&quot;
+    labelColor: &quot;#FCFDFC&quot;
+    altBackground: &quot;#192632&quot;
+    classText: &quot;#FCFDFC&quot;
+    errorBkgColor: &quot;#0F1C28&quot;
+    errorTextColor: &quot;#FCFDFC&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+flowchart LR
+    A[Input] --&gt; B{Validate}
+    B --&gt;|Valid| C[Export]
+    B --&gt;|Invalid| D[Review]
+</pre></section><section><h2>sequence</h2><a download href="apt-neonink-v1-mermaid-sequence.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#021323&quot;
+    primaryColor: &quot;#0F1C28&quot;
+    primaryTextColor: &quot;#FCFDFC&quot;
+    primaryBorderColor: &quot;#FB31D2&quot;
+    secondaryColor: &quot;#192632&quot;
+    secondaryTextColor: &quot;#FCFDFC&quot;
+    secondaryBorderColor: &quot;#7D94AA&quot;
+    tertiaryColor: &quot;#021323&quot;
+    tertiaryTextColor: &quot;#FCFDFC&quot;
+    tertiaryBorderColor: &quot;#BC2FF0&quot;
+    textColor: &quot;#FCFDFC&quot;
+    lineColor: &quot;#CE56FF&quot;
+    mainBkg: &quot;#0F1C28&quot;
+    nodeBorder: &quot;#FB31D2&quot;
+    nodeTextColor: &quot;#FCFDFC&quot;
+    clusterBkg: &quot;#021323&quot;
+    clusterBorder: &quot;#BC2FF0&quot;
+    titleColor: &quot;#FCFDFC&quot;
+    edgeLabelBackground: &quot;#021323&quot;
+    actorBkg: &quot;#0F1C28&quot;
+    actorBorder: &quot;#FB31D2&quot;
+    actorTextColor: &quot;#FCFDFC&quot;
+    actorLineColor: &quot;#CE56FF&quot;
+    signalColor: &quot;#CE56FF&quot;
+    signalTextColor: &quot;#FCFDFC&quot;
+    labelBoxBkgColor: &quot;#0F1C28&quot;
+    labelBoxBorderColor: &quot;#BC2FF0&quot;
+    labelTextColor: &quot;#FCFDFC&quot;
+    loopTextColor: &quot;#FCFDFC&quot;
+    noteBkgColor: &quot;#192632&quot;
+    noteBorderColor: &quot;#7D94AA&quot;
+    noteTextColor: &quot;#FCFDFC&quot;
+    activationBkgColor: &quot;#192632&quot;
+    activationBorderColor: &quot;#7D94AA&quot;
+    sequenceNumberColor: &quot;#021323&quot;
+    labelColor: &quot;#FCFDFC&quot;
+    altBackground: &quot;#192632&quot;
+    classText: &quot;#FCFDFC&quot;
+    errorBkgColor: &quot;#0F1C28&quot;
+    errorTextColor: &quot;#FCFDFC&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+sequenceDiagram
+    participant User
+    participant Pipeline
+    User-&gt;&gt;Pipeline: Import palette
+    Note over Pipeline: Preserve canonical colors
+    Pipeline--&gt;&gt;User: Theme files
+</pre></section><section><h2>class</h2><a download href="apt-neonink-v1-mermaid-class.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#021323&quot;
+    primaryColor: &quot;#0F1C28&quot;
+    primaryTextColor: &quot;#FCFDFC&quot;
+    primaryBorderColor: &quot;#FB31D2&quot;
+    secondaryColor: &quot;#192632&quot;
+    secondaryTextColor: &quot;#FCFDFC&quot;
+    secondaryBorderColor: &quot;#7D94AA&quot;
+    tertiaryColor: &quot;#021323&quot;
+    tertiaryTextColor: &quot;#FCFDFC&quot;
+    tertiaryBorderColor: &quot;#BC2FF0&quot;
+    textColor: &quot;#FCFDFC&quot;
+    lineColor: &quot;#CE56FF&quot;
+    mainBkg: &quot;#0F1C28&quot;
+    nodeBorder: &quot;#FB31D2&quot;
+    nodeTextColor: &quot;#FCFDFC&quot;
+    clusterBkg: &quot;#021323&quot;
+    clusterBorder: &quot;#BC2FF0&quot;
+    titleColor: &quot;#FCFDFC&quot;
+    edgeLabelBackground: &quot;#021323&quot;
+    actorBkg: &quot;#0F1C28&quot;
+    actorBorder: &quot;#FB31D2&quot;
+    actorTextColor: &quot;#FCFDFC&quot;
+    actorLineColor: &quot;#CE56FF&quot;
+    signalColor: &quot;#CE56FF&quot;
+    signalTextColor: &quot;#FCFDFC&quot;
+    labelBoxBkgColor: &quot;#0F1C28&quot;
+    labelBoxBorderColor: &quot;#BC2FF0&quot;
+    labelTextColor: &quot;#FCFDFC&quot;
+    loopTextColor: &quot;#FCFDFC&quot;
+    noteBkgColor: &quot;#192632&quot;
+    noteBorderColor: &quot;#7D94AA&quot;
+    noteTextColor: &quot;#FCFDFC&quot;
+    activationBkgColor: &quot;#192632&quot;
+    activationBorderColor: &quot;#7D94AA&quot;
+    sequenceNumberColor: &quot;#021323&quot;
+    labelColor: &quot;#FCFDFC&quot;
+    altBackground: &quot;#192632&quot;
+    classText: &quot;#FCFDFC&quot;
+    errorBkgColor: &quot;#0F1C28&quot;
+    errorTextColor: &quot;#FCFDFC&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+classDiagram
+    class Palette {
+        +colors
+    }
+    class Theme {
+        +tokens
+    }
+    Palette --&gt; Theme : adapts
+</pre></section><section><h2>state</h2><a download href="apt-neonink-v1-mermaid-state.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#021323&quot;
+    primaryColor: &quot;#0F1C28&quot;
+    primaryTextColor: &quot;#FCFDFC&quot;
+    primaryBorderColor: &quot;#FB31D2&quot;
+    secondaryColor: &quot;#192632&quot;
+    secondaryTextColor: &quot;#FCFDFC&quot;
+    secondaryBorderColor: &quot;#7D94AA&quot;
+    tertiaryColor: &quot;#021323&quot;
+    tertiaryTextColor: &quot;#FCFDFC&quot;
+    tertiaryBorderColor: &quot;#BC2FF0&quot;
+    textColor: &quot;#FCFDFC&quot;
+    lineColor: &quot;#CE56FF&quot;
+    mainBkg: &quot;#0F1C28&quot;
+    nodeBorder: &quot;#FB31D2&quot;
+    nodeTextColor: &quot;#FCFDFC&quot;
+    clusterBkg: &quot;#021323&quot;
+    clusterBorder: &quot;#BC2FF0&quot;
+    titleColor: &quot;#FCFDFC&quot;
+    edgeLabelBackground: &quot;#021323&quot;
+    actorBkg: &quot;#0F1C28&quot;
+    actorBorder: &quot;#FB31D2&quot;
+    actorTextColor: &quot;#FCFDFC&quot;
+    actorLineColor: &quot;#CE56FF&quot;
+    signalColor: &quot;#CE56FF&quot;
+    signalTextColor: &quot;#FCFDFC&quot;
+    labelBoxBkgColor: &quot;#0F1C28&quot;
+    labelBoxBorderColor: &quot;#BC2FF0&quot;
+    labelTextColor: &quot;#FCFDFC&quot;
+    loopTextColor: &quot;#FCFDFC&quot;
+    noteBkgColor: &quot;#192632&quot;
+    noteBorderColor: &quot;#7D94AA&quot;
+    noteTextColor: &quot;#FCFDFC&quot;
+    activationBkgColor: &quot;#192632&quot;
+    activationBorderColor: &quot;#7D94AA&quot;
+    sequenceNumberColor: &quot;#021323&quot;
+    labelColor: &quot;#FCFDFC&quot;
+    altBackground: &quot;#192632&quot;
+    classText: &quot;#FCFDFC&quot;
+    errorBkgColor: &quot;#0F1C28&quot;
+    errorTextColor: &quot;#FCFDFC&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+stateDiagram-v2
+    [*] --&gt; Draft
+    Draft --&gt; Validated : check
+    Validated --&gt; Exported : export
+    Exported --&gt; [*]
+</pre></section><section><h2>er</h2><a download href="apt-neonink-v1-mermaid-er.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#021323&quot;
+    primaryColor: &quot;#0F1C28&quot;
+    primaryTextColor: &quot;#FCFDFC&quot;
+    primaryBorderColor: &quot;#FB31D2&quot;
+    secondaryColor: &quot;#192632&quot;
+    secondaryTextColor: &quot;#FCFDFC&quot;
+    secondaryBorderColor: &quot;#7D94AA&quot;
+    tertiaryColor: &quot;#021323&quot;
+    tertiaryTextColor: &quot;#FCFDFC&quot;
+    tertiaryBorderColor: &quot;#BC2FF0&quot;
+    textColor: &quot;#FCFDFC&quot;
+    lineColor: &quot;#CE56FF&quot;
+    mainBkg: &quot;#0F1C28&quot;
+    nodeBorder: &quot;#FB31D2&quot;
+    nodeTextColor: &quot;#FCFDFC&quot;
+    clusterBkg: &quot;#021323&quot;
+    clusterBorder: &quot;#BC2FF0&quot;
+    titleColor: &quot;#FCFDFC&quot;
+    edgeLabelBackground: &quot;#021323&quot;
+    actorBkg: &quot;#0F1C28&quot;
+    actorBorder: &quot;#FB31D2&quot;
+    actorTextColor: &quot;#FCFDFC&quot;
+    actorLineColor: &quot;#CE56FF&quot;
+    signalColor: &quot;#CE56FF&quot;
+    signalTextColor: &quot;#FCFDFC&quot;
+    labelBoxBkgColor: &quot;#0F1C28&quot;
+    labelBoxBorderColor: &quot;#BC2FF0&quot;
+    labelTextColor: &quot;#FCFDFC&quot;
+    loopTextColor: &quot;#FCFDFC&quot;
+    noteBkgColor: &quot;#192632&quot;
+    noteBorderColor: &quot;#7D94AA&quot;
+    noteTextColor: &quot;#FCFDFC&quot;
+    activationBkgColor: &quot;#192632&quot;
+    activationBorderColor: &quot;#7D94AA&quot;
+    sequenceNumberColor: &quot;#021323&quot;
+    labelColor: &quot;#FCFDFC&quot;
+    altBackground: &quot;#192632&quot;
+    classText: &quot;#FCFDFC&quot;
+    errorBkgColor: &quot;#0F1C28&quot;
+    errorTextColor: &quot;#FCFDFC&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+erDiagram
+    PALETTE ||--o{ TOKEN : supplies
+    PALETTE {
+        string identity
+    }
+    TOKEN {
+        string source
+    }
+</pre></section></html>

@@ -1,0 +1,7 @@
+# Aptlantis-Coffeescript-v1 / Mermaid
+
+Reference contract: Mermaid base theme, Classic appearance, JSON initialize/CLI config; frontmatter requires Mermaid 10.5+. Init directives are a legacy compatibility format. Generation writes source only and performs no Mermaid rendering. Flowchart, sequence, class, state and ER examples exercise a bounded subset; other properties and diagram families can use renderer-derived colors. GitHub/GitLab/Obsidian use host-managed versions and may filter configuration. Notion and Confluence/plugin support is partial and requires testing in the host. No CSS injection, downloaded fonts, Neo or hand-drawn appearance is requested. Native application import/rendering and visual acceptance remain pending.
+
+Pass `apt-coffeescript-v1-mermaid.json` to `mmdc -c`, or parse it and pass the object to `mermaid.initialize(config)` in your application. The host owns startOnLoad and security policy. For Markdown, paste a complete `.mmd` specimen into a Mermaid fence. For an existing diagram, prepend the frontmatter fragment or the init fragment after removing its previous theme configuration; use one format at a time. The two fragments are configuration only and need a diagram body.
+
+The canvas background is also a host responsibility: apply themeVariables.background to the containing element or the CLI background option. The standalone JSON is a Mermaid configuration object, not a named built-in theme or an application installation package.

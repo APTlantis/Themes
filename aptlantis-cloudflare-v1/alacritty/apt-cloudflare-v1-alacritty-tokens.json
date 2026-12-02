@@ -1,0 +1,813 @@
+{
+  "target": "alacritty",
+  "budget": 20,
+  "named_count": 20,
+  "unique_count": 17,
+  "tokens": {
+    "background": {
+      "hex": "#0E1826",
+      "rgb": [
+        14,
+        24,
+        38
+      ],
+      "oklch": [
+        0.20703311155687928,
+        0.03170494277977813,
+        256.90394376247013
+      ],
+      "weight": 277.0,
+      "origin": {
+        "source": "color_04",
+        "purpose": "app background",
+        "requested_oklch": [
+          0.20703311155687928,
+          0.03170494277977813,
+          256.90394376247013
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "foreground": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1881.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "body text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "cursor": {
+      "hex": "#49678B",
+      "rgb": [
+        73,
+        103,
+        139
+      ],
+      "oklch": [
+        0.5057715311079416,
+        0.06767668889043518,
+        253.52394974923158
+      ],
+      "requested_oklch": [
+        0.5062855066975249,
+        0.06789819049151449,
+        253.76876737334055
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_06",
+        "purpose": "cursor",
+        "requested_oklch": [
+          0.5062855066975249,
+          0.06789819049151449,
+          253.76876737334055
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "selection": {
+      "hex": "#4C1F00",
+      "rgb": [
+        76,
+        31,
+        0
+      ],
+      "oklch": [
+        0.30027378667450744,
+        0.07942138932898682,
+        49.96608030349629
+      ],
+      "requested_oklch": [
+        0.3,
+        0.0983465262347557,
+        50.57027563097874
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_22",
+        "purpose": "selection background",
+        "requested_oklch": [
+          0.3,
+          0.0983465262347557,
+          50.57027563097874
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "black": {
+      "hex": "#808080",
+      "rgb": [
+        128,
+        128,
+        128
+      ],
+      "oklch": [
+        0.5998708056221469,
+        5.578801654593729e-16,
+        0.0
+      ],
+      "requested_oklch": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_01",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.6,
+          0.0,
+          0.0
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "brightBlack": {
+      "hex": "#989898",
+      "rgb": [
+        152,
+        152,
+        152
+      ],
+      "oklch": [
+        0.6796802947643182,
+        4.440892098500626e-16,
+        0.0
+      ],
+      "requested_oklch": [
+        0.6798708056221469,
+        0.0,
+        0.0
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_01",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.6798708056221469,
+          0.0,
+          0.0
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "red": {
+      "hex": "#A4786E",
+      "rgb": [
+        164,
+        120,
+        110
+      ],
+      "oklch": [
+        0.6137624108608066,
+        0.057683474873177557,
+        33.157582052736544
+      ],
+      "requested_oklch": [
+        0.6136570605291369,
+        0.05760039269077729,
+        33.1856675367613
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_07",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.6136570605291369,
+          0.05760039269077729,
+          33.1856675367613
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "brightRed": {
+      "hex": "#BD9086",
+      "rgb": [
+        189,
+        144,
+        134
+      ],
+      "oklch": [
+        0.6933374832926275,
+        0.05690762083097634,
+        32.78253140024639
+      ],
+      "requested_oklch": [
+        0.6937624108608066,
+        0.05760039269077729,
+        33.1856675367613
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_07",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.6937624108608066,
+          0.05760039269077729,
+          33.1856675367613
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "green": {
+      "hex": "#8D843E",
+      "rgb": [
+        141,
+        132,
+        62
+      ],
+      "oklch": [
+        0.6061903786244643,
+        0.09201350078497514,
+        102.04463626208792
+      ],
+      "requested_oklch": [
+        0.6051972585088873,
+        0.09156040873836352,
+        102.17279942209726
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_12",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.6051972585088873,
+          0.09156040873836352,
+          102.17279942209726
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "brightGreen": {
+      "hex": "#A59C57",
+      "rgb": [
+        165,
+        156,
+        87
+      ],
+      "oklch": [
+        0.6850229653521988,
+        0.09094469814135381,
+        101.89879792278053
+      ],
+      "requested_oklch": [
+        0.6861903786244643,
+        0.09156040873836352,
+        102.17279942209726
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_12",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.6861903786244643,
+          0.09156040873836352,
+          102.17279942209726
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "yellow": {
+      "hex": "#FAD069",
+      "rgb": [
+        250,
+        208,
+        105
+      ],
+      "oklch": [
+        0.8738921768905346,
+        0.13013041888732738,
+        87.3199079678967
+      ],
+      "weight": 334.0,
+      "origin": {
+        "source": "color_27",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.8738921768905346,
+          0.13013041888732738,
+          87.3199079678967
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "brightYellow": {
+      "hex": "#FFEEC8",
+      "rgb": [
+        255,
+        238,
+        200
+      ],
+      "oklch": [
+        0.9531373348623473,
+        0.05267660610624002,
+        86.76064563924137
+      ],
+      "requested_oklch": [
+        0.9538921768905345,
+        0.13013041888732738,
+        87.3199079678967
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_27",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.9538921768905345,
+          0.13013041888732738,
+          87.3199079678967
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "blue": {
+      "hex": "#6284B2",
+      "rgb": [
+        98,
+        132,
+        178
+      ],
+      "oklch": [
+        0.6063487335754286,
+        0.08041325415821178,
+        256.14916780544434
+      ],
+      "requested_oklch": [
+        0.6060075869742879,
+        0.08099032898320424,
+        257.0006312828737
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.6060075869742879,
+          0.08099032898320424,
+          257.0006312828737
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "brightBlue": {
+      "hex": "#7A9CCC",
+      "rgb": [
+        122,
+        156,
+        204
+      ],
+      "oklch": [
+        0.6857677101917371,
+        0.08076577701011108,
+        257.0378925668017
+      ],
+      "requested_oklch": [
+        0.6863487335754286,
+        0.08099032898320424,
+        257.0006312828737
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.6863487335754286,
+          0.08099032898320424,
+          257.0006312828737
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "magenta": {
+      "hex": "#6284B2",
+      "rgb": [
+        98,
+        132,
+        178
+      ],
+      "oklch": [
+        0.6063487335754286,
+        0.08041325415821178,
+        256.14916780544434
+      ],
+      "requested_oklch": [
+        0.6060075869742879,
+        0.08099032898320424,
+        257.0006312828737
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.6060075869742879,
+          0.08099032898320424,
+          257.0006312828737
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "brightMagenta": {
+      "hex": "#7A9CCC",
+      "rgb": [
+        122,
+        156,
+        204
+      ],
+      "oklch": [
+        0.6857677101917371,
+        0.08076577701011108,
+        257.0378925668017
+      ],
+      "requested_oklch": [
+        0.6863487335754286,
+        0.08099032898320424,
+        257.0006312828737
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.6863487335754286,
+          0.08099032898320424,
+          257.0006312828737
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "cyan": {
+      "hex": "#348CD7",
+      "rgb": [
+        52,
+        140,
+        215
+      ],
+      "oklch": [
+        0.6234239723768297,
+        0.14031531463001268,
+        248.20035270147224
+      ],
+      "weight": 33.0,
+      "origin": {
+        "source": "color_19",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.6234239723768297,
+          0.14031531463001268,
+          248.20035270147224
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "brightCyan": {
+      "hex": "#4FA5F2",
+      "rgb": [
+        79,
+        165,
+        242
+      ],
+      "oklch": [
+        0.702807374949215,
+        0.14053030861887433,
+        248.23412960892287
+      ],
+      "requested_oklch": [
+        0.7034239723768296,
+        0.14031531463001268,
+        248.20035270147224
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_19",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.7034239723768296,
+          0.14031531463001268,
+          248.20035270147224
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "white": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1881.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "ANSI text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "brightWhite": {
+      "hex": "#FCFCFB",
+      "rgb": [
+        252,
+        252,
+        251
+      ],
+      "oklch": [
+        0.9907909167140638,
+        0.00131702852618743,
+        106.42361900166105
+      ],
+      "requested_oklch": [
+        0.99,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_32",
+        "purpose": "bright ANSI text",
+        "requested_oklch": [
+          0.99,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    }
+  },
+  "checks": [
+    {
+      "foreground": "foreground",
+      "background": "background",
+      "ratio": 17.67527851204042,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "cursor",
+      "background": "background",
+      "ratio": 3.0545392019048423,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "foreground",
+      "background": "selection",
+      "ratio": 13.841998351572055,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "black",
+      "background": "background",
+      "ratio": 4.516410490268776,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightBlack",
+      "background": "background",
+      "ratio": 6.183402358474616,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "red",
+      "background": "background",
+      "ratio": 4.663514409156165,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightRed",
+      "background": "background",
+      "ratio": 6.3683363226092755,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "green",
+      "background": "background",
+      "ratio": 4.673935546404552,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightGreen",
+      "background": "background",
+      "ratio": 6.36447095692958,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "yellow",
+      "background": "background",
+      "ratio": 12.139093331171043,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightYellow",
+      "background": "background",
+      "ratio": 15.557511788890471,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "blue",
+      "background": "background",
+      "ratio": 4.639897674094495,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightBlue",
+      "background": "background",
+      "ratio": 6.331965725684109,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "magenta",
+      "background": "background",
+      "ratio": 4.639897674094495,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightMagenta",
+      "background": "background",
+      "ratio": 6.331965725684109,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "cyan",
+      "background": "background",
+      "ratio": 4.992966544174846,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightCyan",
+      "background": "background",
+      "ratio": 6.792063265723,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "white",
+      "background": "background",
+      "ratio": 17.67527851204042,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brightWhite",
+      "background": "background",
+      "ratio": 17.37543996510131,
+      "required": 4.5,
+      "pass": true
+    }
+  ],
+  "omitted_canonical": [
+    "color_02",
+    "color_03",
+    "color_05",
+    "color_08",
+    "color_09",
+    "color_10",
+    "color_11",
+    "color_13",
+    "color_15",
+    "color_16",
+    "color_17",
+    "color_18",
+    "color_20",
+    "color_21",
+    "color_23",
+    "color_24",
+    "color_25",
+    "color_26",
+    "color_28",
+    "color_29",
+    "color_30",
+    "color_31"
+  ],
+  "aliases": [
+    [
+      "foreground",
+      "white"
+    ],
+    [
+      "blue",
+      "magenta"
+    ],
+    [
+      "brightBlue",
+      "brightMagenta"
+    ]
+  ],
+  "contrast_failures": 0,
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "cloudflare-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "native_slots": {
+    "primary": {
+      "background": "background",
+      "foreground": "foreground"
+    },
+    "cursor": {
+      "text": "background",
+      "cursor": "cursor"
+    },
+    "selection": {
+      "text": "foreground",
+      "background": "selection"
+    },
+    "normal": {
+      "black": "black",
+      "red": "red",
+      "green": "green",
+      "yellow": "yellow",
+      "blue": "blue",
+      "magenta": "magenta",
+      "cyan": "cyan",
+      "white": "white"
+    },
+    "bright": {
+      "black": "brightBlack",
+      "red": "brightRed",
+      "green": "brightGreen",
+      "yellow": "brightYellow",
+      "blue": "brightBlue",
+      "magenta": "brightMagenta",
+      "cyan": "brightCyan",
+      "white": "brightWhite"
+    }
+  },
+  "palette_artifacts": {
+    "palette": "apt-cloudflare-v1-alacritty-palette.toml",
+    "swatch": "apt-cloudflare-v1-alacritty-swatch.png"
+  },
+  "artifact_paths": {
+    "aptlantis-cloudflare-v1.toml": "apt-cloudflare-v1-alacritty.toml",
+    "palette.toml": "apt-cloudflare-v1-alacritty-palette.toml",
+    "swatch.png": "apt-cloudflare-v1-alacritty-swatch.png",
+    "tokens.json": "apt-cloudflare-v1-alacritty-tokens.json",
+    "validation.json": "apt-cloudflare-v1-alacritty-validation.json"
+  }
+}

@@ -1,0 +1,277 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mermaid source review</title><style>body{font:16px/1.5 system-ui;max-width:1000px;margin:auto;padding:24px;background:#101820;color:#e8edf3}a{color:#a4ccdf}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>Aptlantis-Dbase-v2 / Mermaid source review</h1><p>Reference contract: Mermaid base theme, Classic appearance, JSON initialize/CLI config; frontmatter requires Mermaid 10.5+. Init directives are a legacy compatibility format. Generation writes source only and performs no Mermaid rendering. Flowchart, sequence, class, state and ER examples exercise a bounded subset; other properties and diagram families can use renderer-derived colors. GitHub/GitLab/Obsidian use host-managed versions and may filter configuration. Notion and Confluence/plugin support is partial and requires testing in the host. No CSS injection, downloaded fonts, Neo or hand-drawn appearance is requested. Native application import/rendering and visual acceptance remain pending.</p><p><a download href="apt-dbase-v2-mermaid.json">Download Mermaid JSON config</a></p><section><h2>flowchart</h2><a download href="apt-dbase-v2-mermaid-flowchart.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#01084C&quot;
+    primaryColor: &quot;#0B1C47&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#5A8FFF&quot;
+    secondaryColor: &quot;#142653&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#FDD026&quot;
+    tertiaryColor: &quot;#01084C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#0570F8&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#4B92FF&quot;
+    mainBkg: &quot;#0B1C47&quot;
+    nodeBorder: &quot;#5A8FFF&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#01084C&quot;
+    clusterBorder: &quot;#0570F8&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#01084C&quot;
+    actorBkg: &quot;#0B1C47&quot;
+    actorBorder: &quot;#5A8FFF&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#4B92FF&quot;
+    signalColor: &quot;#4B92FF&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#0B1C47&quot;
+    labelBoxBorderColor: &quot;#0570F8&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#142653&quot;
+    noteBorderColor: &quot;#FDD026&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#142653&quot;
+    activationBorderColor: &quot;#FDD026&quot;
+    sequenceNumberColor: &quot;#01084C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#142653&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#0B1C47&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+flowchart LR
+    A[Input] --&gt; B{Validate}
+    B --&gt;|Valid| C[Export]
+    B --&gt;|Invalid| D[Review]
+</pre></section><section><h2>sequence</h2><a download href="apt-dbase-v2-mermaid-sequence.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#01084C&quot;
+    primaryColor: &quot;#0B1C47&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#5A8FFF&quot;
+    secondaryColor: &quot;#142653&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#FDD026&quot;
+    tertiaryColor: &quot;#01084C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#0570F8&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#4B92FF&quot;
+    mainBkg: &quot;#0B1C47&quot;
+    nodeBorder: &quot;#5A8FFF&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#01084C&quot;
+    clusterBorder: &quot;#0570F8&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#01084C&quot;
+    actorBkg: &quot;#0B1C47&quot;
+    actorBorder: &quot;#5A8FFF&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#4B92FF&quot;
+    signalColor: &quot;#4B92FF&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#0B1C47&quot;
+    labelBoxBorderColor: &quot;#0570F8&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#142653&quot;
+    noteBorderColor: &quot;#FDD026&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#142653&quot;
+    activationBorderColor: &quot;#FDD026&quot;
+    sequenceNumberColor: &quot;#01084C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#142653&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#0B1C47&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+sequenceDiagram
+    participant User
+    participant Pipeline
+    User-&gt;&gt;Pipeline: Import palette
+    Note over Pipeline: Preserve canonical colors
+    Pipeline--&gt;&gt;User: Theme files
+</pre></section><section><h2>class</h2><a download href="apt-dbase-v2-mermaid-class.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#01084C&quot;
+    primaryColor: &quot;#0B1C47&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#5A8FFF&quot;
+    secondaryColor: &quot;#142653&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#FDD026&quot;
+    tertiaryColor: &quot;#01084C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#0570F8&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#4B92FF&quot;
+    mainBkg: &quot;#0B1C47&quot;
+    nodeBorder: &quot;#5A8FFF&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#01084C&quot;
+    clusterBorder: &quot;#0570F8&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#01084C&quot;
+    actorBkg: &quot;#0B1C47&quot;
+    actorBorder: &quot;#5A8FFF&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#4B92FF&quot;
+    signalColor: &quot;#4B92FF&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#0B1C47&quot;
+    labelBoxBorderColor: &quot;#0570F8&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#142653&quot;
+    noteBorderColor: &quot;#FDD026&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#142653&quot;
+    activationBorderColor: &quot;#FDD026&quot;
+    sequenceNumberColor: &quot;#01084C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#142653&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#0B1C47&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+classDiagram
+    class Palette {
+        +colors
+    }
+    class Theme {
+        +tokens
+    }
+    Palette --&gt; Theme : adapts
+</pre></section><section><h2>state</h2><a download href="apt-dbase-v2-mermaid-state.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#01084C&quot;
+    primaryColor: &quot;#0B1C47&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#5A8FFF&quot;
+    secondaryColor: &quot;#142653&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#FDD026&quot;
+    tertiaryColor: &quot;#01084C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#0570F8&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#4B92FF&quot;
+    mainBkg: &quot;#0B1C47&quot;
+    nodeBorder: &quot;#5A8FFF&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#01084C&quot;
+    clusterBorder: &quot;#0570F8&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#01084C&quot;
+    actorBkg: &quot;#0B1C47&quot;
+    actorBorder: &quot;#5A8FFF&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#4B92FF&quot;
+    signalColor: &quot;#4B92FF&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#0B1C47&quot;
+    labelBoxBorderColor: &quot;#0570F8&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#142653&quot;
+    noteBorderColor: &quot;#FDD026&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#142653&quot;
+    activationBorderColor: &quot;#FDD026&quot;
+    sequenceNumberColor: &quot;#01084C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#142653&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#0B1C47&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+stateDiagram-v2
+    [*] --&gt; Draft
+    Draft --&gt; Validated : check
+    Validated --&gt; Exported : export
+    Exported --&gt; [*]
+</pre></section><section><h2>er</h2><a download href="apt-dbase-v2-mermaid-er.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#01084C&quot;
+    primaryColor: &quot;#0B1C47&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#5A8FFF&quot;
+    secondaryColor: &quot;#142653&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#FDD026&quot;
+    tertiaryColor: &quot;#01084C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#0570F8&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#4B92FF&quot;
+    mainBkg: &quot;#0B1C47&quot;
+    nodeBorder: &quot;#5A8FFF&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#01084C&quot;
+    clusterBorder: &quot;#0570F8&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#01084C&quot;
+    actorBkg: &quot;#0B1C47&quot;
+    actorBorder: &quot;#5A8FFF&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#4B92FF&quot;
+    signalColor: &quot;#4B92FF&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#0B1C47&quot;
+    labelBoxBorderColor: &quot;#0570F8&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#142653&quot;
+    noteBorderColor: &quot;#FDD026&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#142653&quot;
+    activationBorderColor: &quot;#FDD026&quot;
+    sequenceNumberColor: &quot;#01084C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#142653&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#0B1C47&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+erDiagram
+    PALETTE ||--o{ TOKEN : supplies
+    PALETTE {
+        string identity
+    }
+    TOKEN {
+        string source
+    }
+</pre></section></html>
